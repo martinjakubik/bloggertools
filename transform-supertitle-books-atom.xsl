@@ -244,6 +244,38 @@
 
     <xsl:template match="p">
         <p><xsl:apply-templates></xsl:apply-templates></p>
+        <xsl:variable name="pullQuoteGapCharacterCount">600</xsl:variable>
+        <xsl:variable name="allPreviousParagraphs">
+            <xsl:for-each select="preceding-sibling::p">
+                <xsl:value-of select="text()" />
+            </xsl:for-each>
+        </xsl:variable>
+        <xsl:variable name="allPreviousParagraphsButOne">
+            <xsl:for-each select="preceding-sibling::p/preceding-sibling::p">
+                <xsl:value-of select="text()" />
+            </xsl:for-each>
+        </xsl:variable>
+        <xsl:if test="string-length($allPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 1 and string-length($allPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 1">
+            <div class="pullQuote">
+                <xsl:call-template name="pullQuote">
+                    <xsl:with-param name="pullQuoteIndex" as="float" select="1" />
+                </xsl:call-template>
+            </div>
+        </xsl:if>
+        <xsl:if test="string-length($allPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 2 and string-length($allPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 2">
+            <div class="pullQuote">
+                <xsl:call-template name="pullQuote">
+                    <xsl:with-param name="pullQuoteIndex" as="float" select="2" />
+                </xsl:call-template>
+            </div>
+        </xsl:if>
+        <xsl:if test="string-length($allPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 3 and string-length($allPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 3">
+            <div class="pullQuote">
+                <xsl:call-template name="pullQuote">
+                    <xsl:with-param name="pullQuoteIndex" as="float" select="3" />
+                </xsl:call-template>
+            </div>
+        </xsl:if>
     </xsl:template>
 
     <xsl:template match="i">
@@ -310,5 +342,10 @@
       </xsl:variable>
 
       <xsl:value-of select="concat($strShortMonth, ' ', $strDay, $strSuffix, ', ', $strYear)"/>
+    </xsl:template>
+
+    <xsl:template name="pullQuote">
+        <xsl:param name="pullQuoteIndex" select="1" />
+        <xsl:value-of select="../p[mark/@class='pullQuote'][$pullQuoteIndex]/mark" />
     </xsl:template>
   </xsl:stylesheet>
