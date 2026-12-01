@@ -243,33 +243,41 @@
     </xsl:template>
 
     <xsl:template match="p">
-        <p><xsl:apply-templates></xsl:apply-templates></p>
-        <xsl:variable name="pullQuoteGapCharacterCount">600</xsl:variable>
-        <xsl:variable name="allPreviousParagraphs">
+        <xsl:variable name="pullQuoteGapCharacterCount">2400</xsl:variable>
+        <xsl:variable name="countAllPreviousParagraphs">
+            <xsl:value-of select="text()" />
             <xsl:for-each select="preceding-sibling::p">
                 <xsl:value-of select="text()" />
             </xsl:for-each>
         </xsl:variable>
-        <xsl:variable name="allPreviousParagraphsButOne">
-            <xsl:for-each select="preceding-sibling::p/preceding-sibling::p">
+        <xsl:variable name="countAllPreviousParagraphsButOne">
+            <xsl:for-each select="preceding-sibling::p">
                 <xsl:value-of select="text()" />
             </xsl:for-each>
         </xsl:variable>
-        <xsl:if test="string-length($allPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 1 and string-length($allPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 1">
+        <p>
+            <xsl:apply-templates></xsl:apply-templates>
+            <!--
+            <xsl:text> </xsl:text>
+            <xsl:value-of select="string-length($countAllPreviousParagraphsButOne)" /> ;
+            <xsl:value-of select="string-length($countAllPreviousParagraphs)" />
+            -->
+        </p>
+        <xsl:if test="string-length($countAllPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 1 and string-length($countAllPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 1">
             <div class="pullQuote">
                 <xsl:call-template name="pullQuote">
                     <xsl:with-param name="pullQuoteIndex" as="float" select="1" />
                 </xsl:call-template>
             </div>
         </xsl:if>
-        <xsl:if test="string-length($allPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 2 and string-length($allPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 2">
+        <xsl:if test="string-length($countAllPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 2 and string-length($countAllPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 2">
             <div class="pullQuote">
                 <xsl:call-template name="pullQuote">
                     <xsl:with-param name="pullQuoteIndex" as="float" select="2" />
                 </xsl:call-template>
             </div>
         </xsl:if>
-        <xsl:if test="string-length($allPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 3 and string-length($allPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 3">
+        <xsl:if test="string-length($countAllPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 3 and string-length($countAllPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 3">
             <div class="pullQuote">
                 <xsl:call-template name="pullQuote">
                     <xsl:with-param name="pullQuoteIndex" as="float" select="3" />
