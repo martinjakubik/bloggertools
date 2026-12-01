@@ -242,6 +242,7 @@
         </exsl:document>
     </xsl:template>
 
+    <!-- prints a paragraph, followed by a pull quote if appropriate -->
     <xsl:template match="p">
         <xsl:variable name="pullQuoteGapCharacterCount">2400</xsl:variable>
         <xsl:variable name="countAllPreviousParagraphs">
