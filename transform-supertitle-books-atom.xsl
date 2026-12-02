@@ -265,25 +265,19 @@
             -->
         </p>
         <xsl:if test="string-length($countAllPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 1 and string-length($countAllPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 1">
-            <div class="pullQuote">
-                <xsl:call-template name="pullQuote">
-                    <xsl:with-param name="pullQuoteIndex" as="float" select="1" />
-                </xsl:call-template>
-            </div>
+            <xsl:call-template name="pullQuote">
+                <xsl:with-param name="pullQuoteIndex" as="float" select="1" />
+            </xsl:call-template>
         </xsl:if>
         <xsl:if test="string-length($countAllPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 2 and string-length($countAllPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 2">
-            <div class="pullQuote">
-                <xsl:call-template name="pullQuote">
-                    <xsl:with-param name="pullQuoteIndex" as="float" select="2" />
-                </xsl:call-template>
-            </div>
+            <xsl:call-template name="pullQuote">
+                <xsl:with-param name="pullQuoteIndex" as="float" select="2" />
+            </xsl:call-template>
         </xsl:if>
         <xsl:if test="string-length($countAllPreviousParagraphs) &gt; $pullQuoteGapCharacterCount * 3 and string-length($countAllPreviousParagraphsButOne) &lt; $pullQuoteGapCharacterCount * 3">
-            <div class="pullQuote">
-                <xsl:call-template name="pullQuote">
-                    <xsl:with-param name="pullQuoteIndex" as="float" select="3" />
-                </xsl:call-template>
-            </div>
+            <xsl:call-template name="pullQuote">
+                <xsl:with-param name="pullQuoteIndex" as="float" select="3" />
+            </xsl:call-template>
         </xsl:if>
     </xsl:template>
 
@@ -355,6 +349,8 @@
 
     <xsl:template name="pullQuote">
         <xsl:param name="pullQuoteIndex" select="1" />
-        <xsl:value-of select="../p[mark/@class='pullQuote'][$pullQuoteIndex]/mark" />
+        <div class="pullQuote">
+            <xsl:value-of select="../p[mark/@class='pullQuote'][$pullQuoteIndex]/mark" />
+        </div>
     </xsl:template>
   </xsl:stylesheet>
