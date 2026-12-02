@@ -349,8 +349,10 @@
 
     <xsl:template name="pullQuote">
         <xsl:param name="pullQuoteIndex" select="1" />
-        <div class="pullQuote">
-            <xsl:value-of select="../p[mark/@class='pullQuote'][$pullQuoteIndex]/mark" />
-        </div>
+        <xsl:if test="count(../p[mark/@class='pullQuote'][$pullQuoteIndex]) &gt; 0">
+            <div class="pullQuote">
+                <xsl:value-of select="../p[mark/@class='pullQuote'][$pullQuoteIndex]/mark" />
+            </div>
+        </xsl:if>
     </xsl:template>
   </xsl:stylesheet>
