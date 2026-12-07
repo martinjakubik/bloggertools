@@ -6,6 +6,29 @@
 
     <xsl:variable name="siteRootUrl">https://www.supertitle.org/content/dlog/app</xsl:variable>
 
+    <!-- generates all posts, the index and the count -->
+    <xsl:template match="/">
+        <xsl:apply-templates select="/feed/entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" />
+        <xsl:apply-templates select="/feed[entry/category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid'][position() &lt; 5]" mode="index" />
+        <exsl:document href="./result.html">
+            <html>
+                <head>
+                    <link rel="stylesheet" href="screen.css"></link>
+                </head>
+                <body>
+                    <ul>
+                        <li>
+                            <p>entries: <xsl:value-of select="count(/feed/entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid'])"></xsl:value-of></p>
+                        </li>
+                    </ul>
+                    <div id="footer">
+                        <p>This page uses fonts from <a href="https://github.com/theleagueof/fanwood">The League of Movable Type</a>.</p>
+                    </div>
+                </body>
+            </html>
+        </exsl:document>
+    </xsl:template>
+
     <!-- generates an index of all posts -->
     <xsl:template match="/feed" mode="index">
         <exsl:document href="./postIndex.html">
@@ -13,9 +36,9 @@
             <html>
                 <head>
                     <meta charset="utf-8" />
-                    <link rel="stylesheet" title="supertitle:palette" href="../../../palette.css"></link>
-                    <link rel="stylesheet" title="supertitle:site" href="../../../screen.css"></link>
-                    <link rel="stylesheet" title="supertitle:app" href="screen.css"></link>
+                    <link rel="stylesheet" href="../../../palette.css"></link>
+                    <link rel="stylesheet" href="../../../screen.css"></link>
+                    <link rel="stylesheet" href="screen.css"></link>
                 </head>
                 <body>
                     <div class="navigation">
