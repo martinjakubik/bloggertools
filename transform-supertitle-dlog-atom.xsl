@@ -9,7 +9,7 @@
     <!-- generates all posts, the index and the count -->
     <xsl:template match="/">
         <xsl:apply-templates select="/feed/entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" />
-        <xsl:apply-templates select="/feed[entry/category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid'][position() &lt; 5]" mode="index" />
+        <xsl:apply-templates select="/feed" mode="index" />
         <exsl:document href="./result.html">
             <html>
                 <head>
@@ -44,7 +44,9 @@
                     <div class="navigation">
                         <a id="navigatehome" href="../../../index.html">Supertitle Home</a>
                     </div>
-                    <xsl:apply-templates select="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid'][generate-id(.)=generate-id(key('postYearKey', substring(published, 1, 4))[1])]" mode="index"></xsl:apply-templates>
+                    <ul>
+                        <xsl:apply-templates select="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index"></xsl:apply-templates>
+                    </ul>
                     <script src="../../../app.js" type="module"></script>
                     <div id="footer">
                         <p>This page uses fonts from <a href="https://github.com/theleagueof/fanwood">The League of Movable Type</a>.</p>
@@ -56,23 +58,21 @@
 
     <!-- in the index, lists the posts for a single year -->
     <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index">
-        <h1 class="postYear"><xsl:value-of select="substring(published, 1, 4)"></xsl:value-of></h1>
-        <ul>
-            <xsl:for-each select="key('postYearKey', substring(published, 1, 4))">
-                <li>
-                    <p>
-                        <a>
-                            <xsl:attribute name="href">
-                                <xsl:apply-templates select="." mode="linkref">
-                                    <xsl:with-param name="linkSource">index</xsl:with-param>
-                                </xsl:apply-templates>
-                            </xsl:attribute>
-                            <xsl:apply-templates select="." mode="title" />
-                        </a>
-                    </p>
-                </li>
-            </xsl:for-each>
-        </ul>
+    </xsl:template>
+
+    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid'][position() &lt;= 5]" mode="index">
+        <li>
+            <p>
+                <a>
+                    <xsl:attribute name="href">
+                        <xsl:apply-templates select="." mode="linkref">
+                            <xsl:with-param name="linkSource">index</xsl:with-param>
+                        </xsl:apply-templates>
+                    </xsl:attribute>
+                    <xsl:apply-templates select="." mode="title" />
+                </a>
+            </p>
+        </li>
     </xsl:template>
 
     <!-- prints a paragraph, followed by a pull quote if appropriate -->
