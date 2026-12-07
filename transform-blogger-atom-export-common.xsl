@@ -162,7 +162,7 @@
                     </div>
                     <div class="post">
                         <div class="postTitle">
-                            <xsl:apply-templates select="." mode="title" />
+                            <span><xsl:apply-templates select="." mode="title" /></span>
                         </div>
                         <div class="metadata">
                             <div class="postDatePublished"><xsl:value-of select="published" /></div>
