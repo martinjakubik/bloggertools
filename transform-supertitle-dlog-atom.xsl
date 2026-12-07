@@ -13,9 +13,9 @@
             <html>
                 <head>
                     <meta charset="utf-8" />
-                    <link rel="stylesheet" href="../../../palette.css"></link>
-                    <link rel="stylesheet" href="../../../screen.css"></link>
-                    <link rel="stylesheet" href="screen.css"></link>
+                    <link rel="stylesheet" title="supertitle:palette" href="../../../palette.css"></link>
+                    <link rel="stylesheet" title="supertitle:site" href="../../../screen.css"></link>
+                    <link rel="stylesheet" title="supertitle:app" href="screen.css"></link>
                 </head>
                 <body>
                     <div class="navigation">

@@ -11,7 +11,7 @@
         <exsl:document href="./result.html">
             <html>
                 <head>
-                    <link rel="stylesheet" href="screen.css"></link>
+                    <link rel="stylesheet" title="supertitle:count" href="screen.css"></link>
                 </head>
                 <body>
                     <ul>
@@ -118,17 +118,17 @@
             <html>
                 <head>
                     <meta charset="utf-8" />
-                    <link rel="stylesheet" title="supertitle:books" type="text/css" media="screen">
+                    <link rel="stylesheet" title="supertitle:palette" type="text/css" media="screen">
                         <xsl:attribute name="href">
                             <xsl:text>../../../../../palette.css</xsl:text>
                         </xsl:attribute>
                     </link>
-                    <link rel="stylesheet" title="supertitle:books" type="text/css" media="screen">
+                    <link rel="stylesheet" title="supertitle:site" type="text/css" media="screen">
                         <xsl:attribute name="href">
                             <xsl:text>../../../../../screen.css</xsl:text>
                         </xsl:attribute>
                     </link>
-                    <link rel="stylesheet" title="supertitle:books" type="text/css" media="screen">
+                    <link rel="stylesheet" title="supertitle:app" type="text/css" media="screen">
                         <xsl:attribute name="href">
                             <xsl:text>../../screen.css</xsl:text>
                         </xsl:attribute>
