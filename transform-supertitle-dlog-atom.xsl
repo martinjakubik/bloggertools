@@ -61,7 +61,7 @@
                     </a>
                 </p>
                 <p>
-                    <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 70)"></xsl:value-of>
+                    <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
                 </p>
             </div>
         </xsl:if>
