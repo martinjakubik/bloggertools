@@ -46,9 +46,9 @@
                     <div class="navigation">
                         <a id="navigatehome" href="../../../index.html">Supertitle Home</a>
                     </div>
-                    <ul>
+                    <div class="page">
                         <xsl:apply-templates select="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index"></xsl:apply-templates>
-                    </ul>
+                    </div>
                     <script src="../../../app.js" type="module"></script>
                     <div id="footer">
                         <p>This page uses fonts from <a href="https://github.com/theleagueof/fanwood">The League of Movable Type</a>.</p>
