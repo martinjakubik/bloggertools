@@ -6,6 +6,8 @@
 
     <xsl:variable name="siteRootUrl">https://www.supertitle.org/content/dlog/app</xsl:variable>
 
+    <xsl:param name="numberOfPostsInIndex">10</xsl:param>
+
     <!-- generates all posts, the index and the count -->
     <xsl:template match="/">
         <xsl:apply-templates select="/feed/entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" />
@@ -56,23 +58,26 @@
         </exsl:document>
     </xsl:template>
 
-    <!-- in the index, lists the posts for a single year -->
+    <!-- in the index, skips all posts by default -->
     <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index">
     </xsl:template>
 
-    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid'][position() &lt;= 5]" mode="index">
-        <li>
-            <p>
-                <a>
-                    <xsl:attribute name="href">
-                        <xsl:apply-templates select="." mode="linkref">
-                            <xsl:with-param name="linkSource">index</xsl:with-param>
-                        </xsl:apply-templates>
-                    </xsl:attribute>
-                    <xsl:apply-templates select="." mode="title" />
-                </a>
-            </p>
-        </li>
+    <!-- in the index, adds the first n posts -->
+    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index">
+        <xsl:if test="position() &lt;= $numberOfPostsInIndex">
+            <div class="indexPost">
+                <p>
+                    <a>
+                        <xsl:attribute name="href">
+                            <xsl:apply-templates select="." mode="linkref">
+                                <xsl:with-param name="linkSource">index</xsl:with-param>
+                            </xsl:apply-templates>
+                        </xsl:attribute>
+                        <xsl:apply-templates select="." mode="title" />
+                    </a>
+                </p>
+            </div>
+        </xsl:if>
     </xsl:template>
 
     <!-- prints a paragraph, followed by a pull quote if appropriate -->
