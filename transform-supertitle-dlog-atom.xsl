@@ -49,14 +49,7 @@
     <!-- in the index, adds the first n posts -->
     <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index">
         <xsl:choose>
-            <xsl:when test="position() = 3">
-                <div class="indexPost">
-                    <xsl:element name="img">
-                        <xsl:attribute name="src">
-                            <xsl:value-of select="substring-after(./content/div/img[1]/@src, '../../')" />
-                        </xsl:attribute>
-                    </xsl:element>
-                </div>
+            <xsl:when test="position() = 2">
                 <div class="indexPost">
                     <p class="title">
                         <a>
@@ -71,6 +64,13 @@
                     <p>
                         <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
                     </p>
+                </div>
+                <div class="indexPost">
+                    <xsl:element name="img">
+                        <xsl:attribute name="src">
+                            <xsl:value-of select="substring-after(./content/div/img[1]/@src, '../../')" />
+                        </xsl:attribute>
+                    </xsl:element>
                 </div>
             </xsl:when>
             <xsl:when test="position() &lt;= $numberOfPostsInIndex">
