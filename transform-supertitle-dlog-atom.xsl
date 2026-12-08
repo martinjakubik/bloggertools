@@ -46,7 +46,7 @@
                     <div class="navigation">
                         <a id="navigatehome" href="../../../index.html">Supertitle Home</a>
                     </div>
-                    <div class="page">
+                    <div id="page">
                         <xsl:apply-templates select="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index"></xsl:apply-templates>
                     </div>
                     <script src="../../../app.js" type="module"></script>
