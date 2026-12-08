@@ -4,10 +4,8 @@
 
     <xsl:key name="postYearKey" match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" use="substring(published, 1, 4)"></xsl:key>
 
-    <!-- generates all posts, the index and the count -->
-    <xsl:template match="/">
-        <xsl:apply-templates select="/feed/entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" />
-        <xsl:apply-templates select="/feed" mode="index" />
+    <!-- counts the posts -->
+    <xsl:template name="count-posts">
         <exsl:document href="./result.html">
             <html>
                 <head>
@@ -25,6 +23,13 @@
                 </body>
             </html>
         </exsl:document>
+    </xsl:template>
+
+    <!-- generates all posts, the index and the count -->
+    <xsl:template match="/">
+        <xsl:apply-templates select="/feed/entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" />
+        <xsl:apply-templates select="/feed" mode="index" />
+        <xsl:call-template name="count-posts" select="."></xsl:call-template>
     </xsl:template>
 
     <!-- skips unwanted content -->

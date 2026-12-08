@@ -12,23 +12,7 @@
     <xsl:template match="/">
         <xsl:apply-templates select="/feed/entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" />
         <xsl:apply-templates select="/feed" mode="index" />
-        <exsl:document href="./result.html">
-            <html>
-                <head>
-                    <link rel="stylesheet" href="screen.css"></link>
-                </head>
-                <body>
-                    <ul>
-                        <li>
-                            <p>entries: <xsl:value-of select="count(/feed/entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid'])"></xsl:value-of></p>
-                        </li>
-                    </ul>
-                    <div id="footer">
-                        <p>This page uses fonts from <a href="https://github.com/theleagueof/fanwood">The League of Movable Type</a>.</p>
-                    </div>
-                </body>
-            </html>
-        </exsl:document>
+        <xsl:call-template name="count-posts" select="."></xsl:call-template>
     </xsl:template>
 
     <!-- generates an index of all posts -->
