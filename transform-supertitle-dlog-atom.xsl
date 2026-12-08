@@ -50,7 +50,7 @@
     <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index">
         <xsl:if test="position() &lt;= $numberOfPostsInIndex">
             <div class="indexPost">
-                <p>
+                <p class="title">
                     <a>
                         <xsl:attribute name="href">
                             <xsl:apply-templates select="." mode="linkref">
@@ -59,6 +59,9 @@
                         </xsl:attribute>
                         <xsl:apply-templates select="." mode="title" />
                     </a>
+                </p>
+                <p>
+                    <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 70)"></xsl:value-of>
                 </p>
             </div>
         </xsl:if>
