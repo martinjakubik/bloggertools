@@ -49,21 +49,22 @@
     <!-- in the index, adds the first n posts -->
     <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index">
         <xsl:choose>
+            <!-- for the second post, generates title and preview, and adds an image -->
             <xsl:when test="position() = 2">
                 <div class="indexPost">
-                    <p class="title">
-                        <a>
-                            <xsl:attribute name="href">
-                                <xsl:apply-templates select="." mode="linkref">
-                                    <xsl:with-param name="linkSource">index</xsl:with-param>
-                                </xsl:apply-templates>
-                            </xsl:attribute>
+                    <a>
+                        <xsl:attribute name="href">
+                            <xsl:apply-templates select="." mode="linkref">
+                                <xsl:with-param name="linkSource">index</xsl:with-param>
+                            </xsl:apply-templates>
+                        </xsl:attribute>
+                        <p class="title">
                             <xsl:apply-templates select="." mode="title" />
-                        </a>
-                    </p>
-                    <p>
-                        <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
-                    </p>
+                        </p>
+                        <p>
+                            <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
+                        </p>
+                    </a>
                 </div>
                 <div class="indexPost">
                     <xsl:element name="img">
@@ -73,21 +74,22 @@
                     </xsl:element>
                 </div>
             </xsl:when>
+            <!-- for all posts but the second, generates the title and preview text -->
             <xsl:when test="position() &lt;= $numberOfPostsInIndex">
                 <div class="indexPost">
-                    <p class="title">
-                        <a>
-                            <xsl:attribute name="href">
-                                <xsl:apply-templates select="." mode="linkref">
-                                    <xsl:with-param name="linkSource">index</xsl:with-param>
-                                </xsl:apply-templates>
-                            </xsl:attribute>
+                    <a>
+                        <xsl:attribute name="href">
+                            <xsl:apply-templates select="." mode="linkref">
+                                <xsl:with-param name="linkSource">index</xsl:with-param>
+                            </xsl:apply-templates>
+                        </xsl:attribute>
+                        <p class="title">
                             <xsl:apply-templates select="." mode="title" />
-                        </a>
-                    </p>
-                    <p>
-                        <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
-                    </p>
+                        </p>
+                        <p>
+                            <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
+                        </p>
+                    </a>
                 </div>
             </xsl:when>
             <xsl:otherwise>
