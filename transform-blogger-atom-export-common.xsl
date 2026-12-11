@@ -249,7 +249,14 @@
                 </xsl:when>
             </xsl:choose>
             <xsl:attribute name="src">
-                <xsl:value-of select="concat('../../', @src)"></xsl:value-of>
+                <xsl:choose>
+                    <xsl:when test="starts-with(@src, 'https://')">
+                        <xsl:value-of select="@src"></xsl:value-of>
+                    </xsl:when>
+                    <xsl:otherwise>
+                        <xsl:value-of select="concat('../../', @src)"></xsl:value-of>
+                    </xsl:otherwise>
+                </xsl:choose>
             </xsl:attribute>
             <xsl:apply-templates></xsl:apply-templates></img>
     </xsl:template>
