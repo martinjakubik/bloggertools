@@ -69,7 +69,7 @@
                 <div class="indexPost">
                     <xsl:element name="img">
                         <xsl:attribute name="src">
-                            <xsl:value-of select="substring-after(./content/div/img[1]/@src, '../../')" />
+                            <xsl:value-of select="./content/div/img[1]/@src" />
                         </xsl:attribute>
                     </xsl:element>
                 </div>

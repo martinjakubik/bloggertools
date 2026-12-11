@@ -224,7 +224,7 @@
         </a>
     </xsl:template>
 
-    <xsl:template match="img">
+    <xsl:template match="img" mode="index">
         <img>
             <xsl:choose>
                 <xsl:when test="string-length(@class) > 0">
@@ -235,6 +235,21 @@
             </xsl:choose>
             <xsl:attribute name="src">
                 <xsl:value-of select="@src"></xsl:value-of>
+            </xsl:attribute>
+            <xsl:apply-templates></xsl:apply-templates></img>
+    </xsl:template>
+
+    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post']//img">
+        <img>
+            <xsl:choose>
+                <xsl:when test="string-length(@class) > 0">
+                    <xsl:attribute name="class">
+                        <xsl:value-of select="@class"></xsl:value-of>
+                    </xsl:attribute>
+                </xsl:when>
+            </xsl:choose>
+            <xsl:attribute name="src">
+                <xsl:value-of select="concat('../../', @src)"></xsl:value-of>
             </xsl:attribute>
             <xsl:apply-templates></xsl:apply-templates></img>
     </xsl:template>
