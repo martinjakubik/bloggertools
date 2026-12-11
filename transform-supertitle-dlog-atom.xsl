@@ -59,7 +59,7 @@
                             </xsl:apply-templates>
                         </xsl:attribute>
                         <p class="title">
-                            <xsl:apply-templates select="." mode="title" />
+                            <span><xsl:apply-templates select="." mode="title" /></span>
                         </p>
                         <p>
                             <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
@@ -84,7 +84,7 @@
                             </xsl:apply-templates>
                         </xsl:attribute>
                         <p class="title">
-                            <xsl:apply-templates select="." mode="title" />
+                            <span><xsl:apply-templates select="." mode="title" /></span>
                         </p>
                         <p>
                             <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
