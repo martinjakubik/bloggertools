@@ -27,7 +27,7 @@
                     <link rel="stylesheet" href="screen.css"></link>
                 </head>
                 <body>
-                    <div id="page">
+                    <div id="indexPage">
                         <div class="navigation">
                             <a id="navigatehome" href="../../../index.html">Supertitle Home</a>
                         </div>
