@@ -211,6 +211,18 @@
         <blockquote><xsl:apply-templates></xsl:apply-templates></blockquote>
     </xsl:template>
 
+    <xsl:template match="h1">
+        <h1><xsl:apply-templates></xsl:apply-templates></h1>
+    </xsl:template>
+
+    <xsl:template match="h2">
+        <h2><xsl:apply-templates></xsl:apply-templates></h2>
+    </xsl:template>
+
+    <xsl:template match="h3">
+        <h3><xsl:apply-templates></xsl:apply-templates></h3>
+    </xsl:template>
+
     <!-- formats a link as html -->
     <xsl:template match="p/link">
         <xsl:variable name="targetId" select="@targetId"></xsl:variable>
