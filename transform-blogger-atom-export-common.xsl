@@ -199,6 +199,17 @@
         </exsl:document>
     </xsl:template>
 
+    <xsl:template match="a">
+        <xsl:element name="a">
+            <xsl:if test="@href">
+                <xsl:attribute name="href">
+                    <xsl:value-of select="@href" />
+                </xsl:attribute>
+            </xsl:if>
+            <xsl:apply-templates></xsl:apply-templates>
+        </xsl:element>
+    </xsl:template>
+
     <xsl:template match="i">
         <i><xsl:apply-templates></xsl:apply-templates></i>
     </xsl:template>
