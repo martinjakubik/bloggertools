@@ -53,71 +53,81 @@
         <xsl:choose>
             <!-- for the second post, generates title and preview, and adds an image -->
             <xsl:when test="@tag=$tag and position() = 2">
-                <div class="indexPost">
-                    <a>
-                        <xsl:attribute name="href">
-                            <xsl:apply-templates select="." mode="linkref">
-                                <xsl:with-param name="linkSource">index</xsl:with-param>
-                            </xsl:apply-templates>
-                        </xsl:attribute>
+                <a class="indexPost">
+                    <xsl:attribute name="href">
+                        <xsl:apply-templates select="." mode="linkref">
+                            <xsl:with-param name="linkSource">index</xsl:with-param>
+                        </xsl:apply-templates>
+                    </xsl:attribute>
+                    <div>
                         <p class="title">
                             <span><xsl:apply-templates select="." mode="title" /></span>
                         </p>
                         <p>
                             <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
                         </p>
-                    </a>
-                </div>
-                <div class="indexPost">
+                    </div>
+                </a>
+                <a class="indexPost">
+                    <xsl:attribute name="href">
+                        <xsl:apply-templates select="." mode="linkref">
+                            <xsl:with-param name="linkSource">index</xsl:with-param>
+                        </xsl:apply-templates>
+                    </xsl:attribute>
                     <xsl:element name="img">
                         <xsl:attribute name="src">
                             <xsl:value-of select="./content/div/img[1]/@src" />
                         </xsl:attribute>
                     </xsl:element>
-                </div>
+                </a>
             </xsl:when>
             <!-- for the fourth post, adds an image, then generates title and preview in following tile -->
             <xsl:when test="@tag=$tag and position() = 4">
-                <div class="indexPost">
+                <a class="indexPost">
+                    <xsl:attribute name="href">
+                        <xsl:apply-templates select="." mode="linkref">
+                            <xsl:with-param name="linkSource">index</xsl:with-param>
+                        </xsl:apply-templates>
+                    </xsl:attribute>
                     <xsl:element name="img">
                         <xsl:attribute name="src">
                             <xsl:value-of select="./content/div/img[1]/@src" />
                         </xsl:attribute>
                     </xsl:element>
-                </div>
-                <div class="indexPost">
-                    <a>
-                        <xsl:attribute name="href">
-                            <xsl:apply-templates select="." mode="linkref">
-                                <xsl:with-param name="linkSource">index</xsl:with-param>
-                            </xsl:apply-templates>
-                        </xsl:attribute>
+                </a>
+                <a class="indexPost">
+                    <xsl:attribute name="href">
+                        <xsl:apply-templates select="." mode="linkref">
+                            <xsl:with-param name="linkSource">index</xsl:with-param>
+                        </xsl:apply-templates>
+                    </xsl:attribute>
+                    <div>
                         <p class="title">
                             <span><xsl:apply-templates select="." mode="title" /></span>
                         </p>
                         <p>
                             <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
                         </p>
-                    </a>
-                </div>
+                    </div>
+                </a>
             </xsl:when>
-            <!-- for all posts but the second, generates the title and preview text -->
+            <!-- for all posts but the second and fourth, generates the title and preview text -->
             <xsl:when test="@tag=$tag and position() &lt;= $numberOfPostsInIndex">
-                <div class="indexPost">
-                    <a>
-                        <xsl:attribute name="href">
-                            <xsl:apply-templates select="." mode="linkref">
-                                <xsl:with-param name="linkSource">index</xsl:with-param>
-                            </xsl:apply-templates>
-                        </xsl:attribute>
+                <a class="indexPost">
+                    <xsl:attribute name="href">
+                        <xsl:apply-templates select="." mode="linkref">
+                            <xsl:with-param name="linkSource">index</xsl:with-param>
+                        </xsl:apply-templates>
+                    </xsl:attribute>
+                    <div>
                         <p class="title">
                             <span><xsl:apply-templates select="." mode="title" /></span>
                         </p>
                         <p>
                             <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
                         </p>
-                    </a>
-                </div>
+                    </div>
+                </a>
             </xsl:when>
             <xsl:otherwise>
             </xsl:otherwise>
