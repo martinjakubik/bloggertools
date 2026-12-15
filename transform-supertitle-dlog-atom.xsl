@@ -8,6 +8,8 @@
 
     <xsl:param name="numberOfPostsInIndex">10</xsl:param>
 
+    <xsl:param name="tag">magazine</xsl:param>
+
     <!-- generates all posts, the index and the count -->
     <xsl:template match="/">
         <xsl:apply-templates select="/feed/entry[category/@term='post'][id!='uuid']" />
@@ -31,7 +33,7 @@
                         <div class="navigation">
                             <a id="navigatehome" href="../../../index.html">Supertitle Home</a>
                         </div>
-                        <xsl:apply-templates select="entry[category/@term='post'][id!='uuid']" mode="index"></xsl:apply-templates>
+                        <xsl:apply-templates select="entry[category/@term='post'][@tag=$tag][id!='uuid']" mode="index"></xsl:apply-templates>
                     </div>
                     <script src="../../../app.js" type="module"></script>
                     <div id="footer">
@@ -43,14 +45,14 @@
     </xsl:template>
 
     <!-- in the index, skips all posts by default -->
-    <xsl:template match="entry[category/@term='post'][id!='uuid']" mode="index">
+    <xsl:template match="entry[category/@term='post']" mode="index">
     </xsl:template>
 
     <!-- in the index, adds the first n posts -->
     <xsl:template match="entry[category/@term='post'][id!='uuid']" mode="index">
         <xsl:choose>
             <!-- for the second post, generates title and preview, and adds an image -->
-            <xsl:when test="position() = 2">
+            <xsl:when test="@tag=$tag and position() = 2">
                 <div class="indexPost">
                     <a>
                         <xsl:attribute name="href">
@@ -75,7 +77,7 @@
                 </div>
             </xsl:when>
             <!-- for all posts but the second, generates the title and preview text -->
-            <xsl:when test="position() &lt;= $numberOfPostsInIndex">
+            <xsl:when test="@tag=$tag and position() &lt;= $numberOfPostsInIndex">
                 <div class="indexPost">
                     <a>
                         <xsl:attribute name="href">
@@ -105,85 +107,87 @@
         <xsl:variable name="postFilename">
             <xsl:apply-templates select="." mode="filename" />
         </xsl:variable>
-        <exsl:document href="./{$postYear}/{$postMonth}/{$postFilename}.html">
-            <xsl:text disable-output-escaping='yes'>&lt;!DOCTYPE html&gt;</xsl:text>
-            <html>
-                <head>
-                    <meta charset="utf-8" />
-                    <link rel="stylesheet" type="text/css" media="screen">
-                        <xsl:attribute name="href">
-                            <xsl:text>../../../../../palette.css</xsl:text>
-                        </xsl:attribute>
-                    </link>
-                    <link rel="stylesheet" type="text/css" media="screen">
-                        <xsl:attribute name="href">
-                            <xsl:text>../../../../../screen.css</xsl:text>
-                        </xsl:attribute>
-                    </link>
-                    <link rel="stylesheet" type="text/css" media="screen">
-                        <xsl:attribute name="href">
-                            <xsl:text>../../screen.css</xsl:text>
-                        </xsl:attribute>
-                    </link>
-                </head>
-                <body>
-                    <div class="post">
-                        <div class="navigation">
-                            <xsl:if test="./following-sibling::*[category/@term='post'][id!='uuid'][1]">
-                                <a>
-                                    <xsl:attribute name="href">
-                                        <xsl:apply-templates select="./following-sibling::*[category/@term='post'][1]" mode="linkref">
-                                            <xsl:with-param name="linkSource">post</xsl:with-param>
-                                        </xsl:apply-templates>
-                                    </xsl:attribute>
-                                    <xsl:text>previous</xsl:text>
-                                </a>
-                            </xsl:if>
-                            <a href="../../postIndex.html">up</a>
-                            <xsl:if test="./preceding-sibling::*[category/@term='post'][id!='uuid'][1]">
-                                <xsl:if test="./preceding-sibling::*[category/@term='post'][1]/id != 'uuid'">
+        <xsl:if test="@tag=$tag">
+            <exsl:document href="./{$postYear}/{$postMonth}/{$postFilename}.html">
+                <xsl:text disable-output-escaping='yes'>&lt;!DOCTYPE html&gt;</xsl:text>
+                <html>
+                    <head>
+                        <meta charset="utf-8" />
+                        <link rel="stylesheet" type="text/css" media="screen">
+                            <xsl:attribute name="href">
+                                <xsl:text>../../../../../palette.css</xsl:text>
+                            </xsl:attribute>
+                        </link>
+                        <link rel="stylesheet" type="text/css" media="screen">
+                            <xsl:attribute name="href">
+                                <xsl:text>../../../../../screen.css</xsl:text>
+                            </xsl:attribute>
+                        </link>
+                        <link rel="stylesheet" type="text/css" media="screen">
+                            <xsl:attribute name="href">
+                                <xsl:text>../../screen.css</xsl:text>
+                            </xsl:attribute>
+                        </link>
+                    </head>
+                    <body>
+                        <div class="post">
+                            <div class="navigation">
+                                <xsl:if test="./following-sibling::*[category/@term='post'][id!='uuid'][@tag=$tag][1]">
                                     <a>
                                         <xsl:attribute name="href">
-                                            <xsl:apply-templates select="./preceding-sibling::*[category/@term='post'][1]" mode="linkref">
+                                            <xsl:apply-templates select="./following-sibling::*[category/@term='post'][@tag=$tag][1]" mode="linkref">
                                                 <xsl:with-param name="linkSource">post</xsl:with-param>
                                             </xsl:apply-templates>
                                         </xsl:attribute>
-                                        <xsl:text>next</xsl:text>
+                                        <xsl:text>previous</xsl:text>
                                     </a>
                                 </xsl:if>
-                            </xsl:if>
-                        </div>
-                        <div class="postTitle">
-                            <span><xsl:apply-templates select="." mode="title" /></span>
-                        </div>
-                        <div class="metadata">
-                            <div class="postDatePublished"><xsl:value-of select="published" /></div>
-                            <div class="postDateUpdated"><xsl:value-of select="updated" /></div>
-                            <div class="postId"><xsl:value-of select="id" /></div>
-                        </div>
-                        <div class="postContent">
-                            <xsl:apply-templates select="content" />
-                        </div>
-                        <div class="comments">
-                            <xsl:for-each select="/feed/entry[thr:in-reply-to/@ref=$postId]">
-                                <div class="comment">
-                                    <div class="commentTitle"><xsl:value-of select="title" /></div>
-                                    <div class="metadata">
-                                        <div class="commentDatePublished"><xsl:value-of select="published" /></div>
-                                        <div class="commentDateUpdated"><xsl:value-of select="updated" /></div>
-                                        <div class="commentId"><xsl:value-of select="id" /></div>
+                                <a href="../../postIndex.html">up</a>
+                                <xsl:if test="./preceding-sibling::*[category/@term='post'][id!='uuid'][@tag=$tag][1]">
+                                    <xsl:if test="./preceding-sibling::*[category/@term='post'][@tag=$tag][1]/id != 'uuid'">
+                                        <a>
+                                            <xsl:attribute name="href">
+                                                <xsl:apply-templates select="./preceding-sibling::*[category/@term='post'][@tag=$tag][1]" mode="linkref">
+                                                    <xsl:with-param name="linkSource">post</xsl:with-param>
+                                                </xsl:apply-templates>
+                                            </xsl:attribute>
+                                            <xsl:text>next</xsl:text>
+                                        </a>
+                                    </xsl:if>
+                                </xsl:if>
+                            </div>
+                            <div class="postTitle">
+                                <span><xsl:apply-templates select="." mode="title" /></span>
+                            </div>
+                            <div class="metadata">
+                                <div class="postDatePublished"><xsl:value-of select="published" /></div>
+                                <div class="postDateUpdated"><xsl:value-of select="updated" /></div>
+                                <div class="postId"><xsl:value-of select="id" /></div>
+                            </div>
+                            <div class="postContent">
+                                <xsl:apply-templates select="content" />
+                            </div>
+                            <div class="comments">
+                                <xsl:for-each select="/feed/entry[thr:in-reply-to/@ref=$postId]">
+                                    <div class="comment">
+                                        <div class="commentTitle"><xsl:value-of select="title" /></div>
+                                        <div class="metadata">
+                                            <div class="commentDatePublished"><xsl:value-of select="published" /></div>
+                                            <div class="commentDateUpdated"><xsl:value-of select="updated" /></div>
+                                            <div class="commentId"><xsl:value-of select="id" /></div>
+                                        </div>
+                                        <div class="commentContent"><xsl:value-of select="content" /></div>
                                     </div>
-                                    <div class="commentContent"><xsl:value-of select="content" /></div>
-                                </div>
-                            </xsl:for-each>
+                                </xsl:for-each>
+                            </div>
                         </div>
-                    </div>
-                    <div id="footer">
-                        <p>This page uses <a href="https://github.com/theleagueof/raleway">fonts</a> <a href="https://github.com/theleagueof/fanwood">from</a> <a href="https://www.theleagueofmoveabletype.com">The League of Movable Type</a>.</p>
-                    </div>
-                </body>
-            </html>
-        </exsl:document>
+                        <div id="footer">
+                            <p>This page uses <a href="https://github.com/theleagueof/raleway">fonts</a> <a href="https://github.com/theleagueof/fanwood">from</a> <a href="https://www.theleagueofmoveabletype.com">The League of Movable Type</a>.</p>
+                        </div>
+                    </body>
+                </html>
+            </exsl:document>
+        </xsl:if>
     </xsl:template>
 
     <!-- prints a paragraph, followed by a pull quote if appropriate -->
