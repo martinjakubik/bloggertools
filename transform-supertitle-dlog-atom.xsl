@@ -76,6 +76,31 @@
                     </xsl:element>
                 </div>
             </xsl:when>
+            <!-- for the fourth post, adds an image, then generates title and preview in following tile -->
+            <xsl:when test="@tag=$tag and position() = 4">
+                <div class="indexPost">
+                    <xsl:element name="img">
+                        <xsl:attribute name="src">
+                            <xsl:value-of select="./content/div/img[1]/@src" />
+                        </xsl:attribute>
+                    </xsl:element>
+                </div>
+                <div class="indexPost">
+                    <a>
+                        <xsl:attribute name="href">
+                            <xsl:apply-templates select="." mode="linkref">
+                                <xsl:with-param name="linkSource">index</xsl:with-param>
+                            </xsl:apply-templates>
+                        </xsl:attribute>
+                        <p class="title">
+                            <span><xsl:apply-templates select="." mode="title" /></span>
+                        </p>
+                        <p>
+                            <xsl:value-of select="substring(./content/div/p[position() &gt; 1], 0, 200)"></xsl:value-of>
+                        </p>
+                    </a>
+                </div>
+            </xsl:when>
             <!-- for all posts but the second, generates the title and preview text -->
             <xsl:when test="@tag=$tag and position() &lt;= $numberOfPostsInIndex">
                 <div class="indexPost">
