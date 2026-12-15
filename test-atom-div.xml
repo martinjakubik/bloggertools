@@ -10,7 +10,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-05-20T22:41:00.000+02:00</published>
     <updated>2018-05-22T07:50:38.777+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>On rap lyrics</title>
     <content type='html'>
       &lt;div class="separator"&gt;

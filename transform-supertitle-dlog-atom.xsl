@@ -10,7 +10,7 @@
 
     <!-- generates all posts, the index and the count -->
     <xsl:template match="/">
-        <xsl:apply-templates select="/feed/entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" />
+        <xsl:apply-templates select="/feed/entry[category/@term='post'][id!='uuid']" />
         <xsl:apply-templates select="/feed" mode="index" />
         <xsl:call-template name="count-posts" select="."></xsl:call-template>
     </xsl:template>
@@ -31,7 +31,7 @@
                         <div class="navigation">
                             <a id="navigatehome" href="../../../index.html">Supertitle Home</a>
                         </div>
-                        <xsl:apply-templates select="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index"></xsl:apply-templates>
+                        <xsl:apply-templates select="entry[category/@term='post'][id!='uuid']" mode="index"></xsl:apply-templates>
                     </div>
                     <script src="../../../app.js" type="module"></script>
                     <div id="footer">
@@ -43,11 +43,11 @@
     </xsl:template>
 
     <!-- in the index, skips all posts by default -->
-    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index">
+    <xsl:template match="entry[category/@term='post'][id!='uuid']" mode="index">
     </xsl:template>
 
     <!-- in the index, adds the first n posts -->
-    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index">
+    <xsl:template match="entry[category/@term='post'][id!='uuid']" mode="index">
         <xsl:choose>
             <!-- for the second post, generates title and preview, and adds an image -->
             <xsl:when test="position() = 2">
@@ -98,7 +98,7 @@
     </xsl:template>
 
     <!-- generates a single post -->
-    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']">
+    <xsl:template match="entry[category/@term='post'][id!='uuid']">
         <xsl:variable name="postId" select="id"></xsl:variable>
         <xsl:variable name="postYear" select="substring(published, 1, 4)"></xsl:variable>
         <xsl:variable name="postMonth" select="substring(published, 6, 2)"></xsl:variable>
@@ -129,10 +129,10 @@
                 <body>
                     <div class="post">
                         <div class="navigation">
-                            <xsl:if test="./following-sibling::*[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid'][1]">
+                            <xsl:if test="./following-sibling::*[category/@term='post'][id!='uuid'][1]">
                                 <a>
                                     <xsl:attribute name="href">
-                                        <xsl:apply-templates select="./following-sibling::*[category/@term='http://schemas.google.com/blogger/2008/kind#post'][1]" mode="linkref">
+                                        <xsl:apply-templates select="./following-sibling::*[category/@term='post'][1]" mode="linkref">
                                             <xsl:with-param name="linkSource">post</xsl:with-param>
                                         </xsl:apply-templates>
                                     </xsl:attribute>
@@ -140,11 +140,11 @@
                                 </a>
                             </xsl:if>
                             <a href="../../postIndex.html">up</a>
-                            <xsl:if test="./preceding-sibling::*[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid'][1]">
-                                <xsl:if test="./preceding-sibling::*[category/@term='http://schemas.google.com/blogger/2008/kind#post'][1]/id != 'uuid'">
+                            <xsl:if test="./preceding-sibling::*[category/@term='post'][id!='uuid'][1]">
+                                <xsl:if test="./preceding-sibling::*[category/@term='post'][1]/id != 'uuid'">
                                     <a>
                                         <xsl:attribute name="href">
-                                            <xsl:apply-templates select="./preceding-sibling::*[category/@term='http://schemas.google.com/blogger/2008/kind#post'][1]" mode="linkref">
+                                            <xsl:apply-templates select="./preceding-sibling::*[category/@term='post'][1]" mode="linkref">
                                                 <xsl:with-param name="linkSource">post</xsl:with-param>
                                             </xsl:apply-templates>
                                         </xsl:attribute>

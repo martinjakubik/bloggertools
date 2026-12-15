@@ -24,7 +24,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>YYYY-MM-DDThh:mm:ss.mmm+01:00</published>
     <updated>YYYY-MM-DDThh:mm:ss.mmm+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -44,7 +44,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2024-10-31T20:30:14.024+01:00</published>
     <updated>2024-10-31T20:30:14.024+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Bells of Old Tokyo</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -63,7 +63,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2024-09-30T12:01:01.001+02:00</published>
     <updated>2024-09-30T12:01:01.001+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Heart of Tantric Sex</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -83,7 +83,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2024-05-15T14:20:59.302+02:00</published>
     <updated>2024-05-15T14:20:59.302+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Final Curtain</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -102,7 +102,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2024-04-30T20:00:44.778+02:00</published>
     <updated>2024-04-30T20:00:44.778+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Death in Tokyo</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -122,7 +122,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2024-04-15T12:00:01.003+02:00</published>
     <updated>2024-04-15T12:00:01.003+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Newcomer</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -141,7 +141,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2024-03-31:11:00:14.001+02:00</published>
     <updated>2024-03-31:11:00:14.001+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Malice</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -160,7 +160,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2024-02-03T22:49:13.001+01:00</published>
     <updated>2024-02-03T22:49:13.001+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>One Good Turn: A Natural History of the Screwdriver and the Screw</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -179,7 +179,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2024-01-22T22:32:38.001+01:00</published>
     <updated>2024-01-22T22:32:38.001+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>1Q84</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -199,7 +199,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2024-01-01T23:17:00:001+01:00</published>
     <updated>2024-01-01T23:17:00:001+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Teacher</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -218,7 +218,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-12-09T13:24:00.001+01:00</published>
     <updated>2023-12-09T13:24:01.001+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-    term='http://schemas.google.com/blogger/2008/kind#post' />
+    term='post' />
     <title type='text'>Reamde</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -239,7 +239,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-10-31T14:46:54.001+01:00</published>
     <updated>2023-10-31T14:46:54.001+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Sea of Tranquility</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -260,7 +260,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-11-12T14:29:10.001+01:00</published>
     <updated>2023-11-12T14:29:10.001+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-    term='http://schemas.google.com/blogger/2008/kind#post' />
+    term='post' />
     <title type='text'>Snow Crash</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -281,7 +281,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-10-15T22:00:01.001+01:00</published>
     <updated>2023-10-15T22:00:01.001+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Nona the Ninth</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -302,7 +302,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-06-20T22:00:00.000+02:00</published>
     <updated>2023-06-20T22:00:00.000+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>L'anomalie</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -321,7 +321,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-06-15T08:54:13.000+02:00</published>
     <updated>2023-06-15T08:54:13.001+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Monk</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -342,7 +342,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-05-31T12:00:00.000+02:00</published>
     <updated>2023-05-31T12:00:00.001+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Zero History</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -361,7 +361,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-05-15T12:00:00.001+01:00</published>
     <updated>2023-05-15T12:00:00.002+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Confessions of Frannie Langton</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -380,7 +380,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-04-30T12:00:00.001+01:00</published>
     <updated>2023-04-30T12:00:00.002+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Politician</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -399,7 +399,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-04-15T12:00:00.001+01:00</published>
     <updated>2023-04-15T12:00:00.002+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Dentist</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -418,7 +418,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-03-30T12:00:00.001+01:00</published>
     <updated>2023-03-30T12:00:00.002+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Cyclist</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -437,7 +437,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-03-23T22:11:33.301+01:00</published>
     <updated>2023-03-23T22:11:33.301+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Dune</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -460,7 +460,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-03-12T10:26:01.001+01:00</published>
     <updated>2023-03-12T10:26:01.001+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>La Vie, mode d'emploi</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -493,7 +493,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-03-05T20:24:01.001+01:00</published>
     <updated>2023-03-05T20:24:01.001+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Patient</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -514,7 +514,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-02-12T11:05:00.000+01:00</published>
     <updated>2023-02-12T11:05:27.156+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harrow the Ninth</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -562,7 +562,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2023-02-12T10:50:00.007+01:00</published>
     <updated>2023-02-12T11:06:35.746+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Gideon the Ninth</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -597,7 +597,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2022-06-19T12:19:00.001+02:00</published>
     <updated>2022-06-19T12:19:07.818+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Peripheral</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -663,7 +663,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2022-04-30T10:52:00.001+02:00</published>
     <updated>2022-04-30T10:53:25.054+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Agency</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -699,7 +699,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2022-03-15T18:29:00.070+01:00</published>
     <updated>2022-05-02T09:32:38.878+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Spook Country</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -741,7 +741,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2022-03-01T16:46:00.003+01:00</published>
     <updated>2022-03-01T16:46:50.969+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Lincoln Lawyer</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -772,7 +772,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2022-03-01T16:42:00.003+01:00</published>
     <updated>2022-03-01T16:42:56.722+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Curious Incident of the Dog in the Night-Time</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -803,7 +803,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2022-01-04T17:30:00.000+01:00</published>
     <updated>2022-01-04T17:30:03.940+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Project Hail Mary</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -834,7 +834,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-12-27T13:29:00.006+01:00</published>
     <updated>2021-12-27T13:29:48.184+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harrow the Ninth</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -873,7 +873,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-12-04T12:00:00.004+01:00</published>
     <updated>2021-12-04T12:06:35.205+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Le restaurant de l'amour retrouvé</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -905,7 +905,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-11-07T20:43:00.004+01:00</published>
     <updated>2022-02-13T16:22:48.450+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Humble Pi</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -936,7 +936,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-10-20T18:55:00.001+02:00</published>
     <updated>2021-11-06T19:06:41.873+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Kalpa Imperial</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -975,7 +975,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-08-30T18:38:00.002+02:00</published>
     <updated>2021-12-05T13:26:21.352+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Gideon the Ninth</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1012,7 +1012,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-08-09T21:23:00.002+02:00</published>
     <updated>2021-08-10T14:00:04.439+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Shibumi</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1049,7 +1049,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-08-09T21:20:00.003+02:00</published>
     <updated>2021-08-09T21:20:35.560+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Lavinia</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1080,7 +1080,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-08-01T06:56:00.047+02:00</published>
     <updated>2021-08-25T07:09:54.332+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Nineteen Eighty-Four</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1114,7 +1114,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-05-24T20:01:00.001+02:00</published>
     <updated>2021-05-24T20:01:58.155+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Seeress of Kell</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1146,7 +1146,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-04-30T19:55:00.007+02:00</published>
     <updated>2021-05-24T19:59:45.211+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Sorceress of Darshiva</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1178,7 +1178,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-04-18T09:37:00.006+02:00</published>
     <updated>2021-04-18T09:48:52.058+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Demon Lord of Karanda</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1211,7 +1211,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-04-02T09:15:00.003+02:00</published>
     <updated>2021-04-18T09:47:48.921+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>King of the Murgos</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1264,7 +1264,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-03-23T13:19:00.000+01:00</published>
     <updated>2021-03-23T13:19:25.457+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Unicorn Quest: Fire in the Star</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1304,7 +1304,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-03-12T09:02:00.023+01:00</published>
     <updated>2021-04-18T09:44:06.244+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Guardians of the West</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1338,7 +1338,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-01-14T11:15:00.004+01:00</published>
     <updated>2021-01-14T11:15:29.353+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Lady in the Lake</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1369,7 +1369,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-12-31T10:57:00.001+01:00</published>
     <updated>2021-01-14T11:02:36.912+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Enchanters' End Game</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1403,7 +1403,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-12-01T10:19:00.004+01:00</published>
     <updated>2021-01-14T11:16:37.749+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Castle of Wizardry</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1436,7 +1436,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-11-15T10:05:00.001+01:00</published>
     <updated>2021-01-14T11:06:34.861+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Magician's Gambit</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1469,7 +1469,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-11-01T15:45:00.001+01:00</published>
     <updated>2021-01-14T11:06:24.652+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Queen of Sorcery</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1510,7 +1510,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-10-24T11:56:00.004+02:00</published>
     <updated>2021-01-14T11:06:11.013+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Pawn of Prophecy</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1540,7 +1540,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-10-14T15:56:00.023+02:00</published>
     <updated>2021-01-14T11:22:45.010+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Giver</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1573,7 +1573,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-10-10T12:08:00.010+02:00</published>
     <updated>2020-10-24T12:14:22.973+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Interference</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1606,7 +1606,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-10-01T11:57:00.001+02:00</published>
     <updated>2020-10-24T12:04:19.824+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Merry Men</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1636,7 +1636,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-08-27T15:35:00.003+02:00</published>
     <updated>2020-08-27T15:35:13.626+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Wizard of Earthsea</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1677,7 +1677,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-08-21T13:33:00.005+02:00</published>
     <updated>2020-08-21T13:33:50.202+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Secret River</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1708,7 +1708,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-08-09T12:34:00.000+02:00</published>
     <updated>2020-08-09T12:34:00.891+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Strange Case of Dr Jekyll and Mr Hyde</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1742,7 +1742,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-08-04T19:03:00.001+02:00</published>
     <updated>2020-08-04T19:03:37.168+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Talented Mr. Ripley</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1775,7 +1775,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-08-03T08:29:00.000+02:00</published>
     <updated>2020-08-03T08:29:24.631+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Chaos</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1831,7 +1831,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-07-21T18:44:00.001+02:00</published>
     <updated>2020-07-21T18:44:03.846+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Semiosis</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1881,7 +1881,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-07-05T09:27:00.000+02:00</published>
     <updated>2020-07-05T09:27:42.195+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Heureux les heureux</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1911,7 +1911,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-05-08T10:23:00.001+02:00</published>
     <updated>2020-05-08T10:23:36.524+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Rhinocéros</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1942,7 +1942,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-05-08T10:17:00.000+02:00</published>
     <updated>2020-05-08T10:17:30.937+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Don't Panic: Douglas Adams &amp; The Hitchhiker's Guide to the Galaxy</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -1974,7 +1974,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-04-15T09:42:00.004+02:00</published>
     <updated>2020-04-15T09:42:46.131+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2006,7 +2006,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-04-15T09:40:00.000+02:00</published>
     <updated>2020-04-15T09:40:41.429+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Winnetou and Old Shatterhand</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2041,7 +2041,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-04-15T09:30:00.002+02:00</published>
     <updated>2020-04-15T09:30:37.914+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Genius: The Life and Science of Richard Feynman</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2076,7 +2076,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2019-11-24T22:16:00.004+01:00</published>
     <updated>2019-11-24T22:16:56.411+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Sun Is Also a Star</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2108,7 +2108,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2019-11-24T22:16:00.003+01:00</published>
     <updated>2019-11-24T22:16:47.820+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Spy Who Came in from the Cold</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2140,7 +2140,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2019-10-27T21:39:00.001+01:00</published>
     <updated>2019-10-27T21:39:41.433+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Unicorn Quest: Secret in the Stone</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2172,7 +2172,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2019-10-27T21:33:00.000+01:00</published>
     <updated>2019-10-27T21:33:03.254+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harry Potter and the Cursed Child</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2204,7 +2204,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2019-10-27T21:28:00.004+01:00</published>
     <updated>2019-10-27T21:28:45.819+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Quicksilver</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2239,7 +2239,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2019-10-27T18:25:00.002+01:00</published>
     <updated>2019-10-27T18:26:28.813+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Woman in Black</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2271,7 +2271,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2019-04-08T22:47:00.001+02:00</published>
     <updated>2019-04-08T22:51:30.579+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>La Horde du Contrevent</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2304,7 +2304,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-10-03T21:27:00.000+02:00</published>
     <updated>2019-05-05T21:27:49.746+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Blindness</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2335,7 +2335,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-09-06T19:28:00.001+02:00</published>
     <updated>2018-09-06T19:28:44.260+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Berlin Poplars</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2367,7 +2367,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-09-06T19:28:00.000+02:00</published>
     <updated>2018-09-06T19:28:20.779+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Good Earth</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2419,7 +2419,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-04-15T21:21:00.001+02:00</published>
     <updated>2018-04-15T21:21:19.290+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Terror</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2464,7 +2464,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-03-04T11:32:00.001+01:00</published>
     <updated>2018-04-15T21:09:12.659+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Wind in the Willows</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2505,7 +2505,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-01-04T19:20:00.000+01:00</published>
     <updated>2018-01-04T19:20:57.425+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Handmaid's Tale</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2540,7 +2540,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-12-20T22:44:00.003+01:00</published>
     <updated>2017-12-20T22:44:39.783+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Study in Charlotte</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2573,7 +2573,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-12-20T22:39:00.000+01:00</published>
     <updated>2017-12-20T22:39:00.421+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Caves of Steel</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2606,7 +2606,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-12-20T22:36:00.002+01:00</published>
     <updated>2017-12-20T22:36:28.158+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Voyage of the Dawn Treader</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2639,7 +2639,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-11-17T18:48:00.002+01:00</published>
     <updated>2021-12-04T12:08:39.158+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Une rencontre</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2686,7 +2686,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-10-08T10:01:00.002+02:00</published>
     <updated>2017-10-08T10:01:40.028+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Blue Murder</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2736,7 +2736,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-10-08T09:36:00.002+02:00</published>
     <updated>2017-10-08T09:36:26.150+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Ice Blue</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2768,7 +2768,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-08-19T14:09:00.002+02:00</published>
     <updated>2017-08-19T14:09:34.171+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Man in the High Castle</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2805,7 +2805,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-08-19T13:56:00.001+02:00</published>
     <updated>2017-08-19T13:56:16.352+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Prince Caspian</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2838,7 +2838,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-07-11T22:40:00.001+02:00</published>
     <updated>2017-07-11T22:40:26.711+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Lost Horizon</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2870,7 +2870,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-07-06T07:57:00.000+02:00</published>
     <updated>2017-07-06T07:57:17.376+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>La possibilité d'une île</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2902,7 +2902,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-06-03T12:11:00.001+02:00</published>
     <updated>2017-06-03T12:11:58.609+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Horse and His Boy</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2933,7 +2933,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-03-05T21:31:00.001+01:00</published>
     <updated>2017-08-19T22:57:51.901+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Lion, The Witch and The Wardrobe</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -2973,7 +2973,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2017-02-11T23:11:00.001+01:00</published>
     <updated>2017-02-13T11:38:00.704+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Seveneves</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3025,7 +3025,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-12-13T15:58:00.001+01:00</published>
     <updated>2016-12-13T17:22:33.576+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Cryptonomicon</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3077,7 +3077,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-11-12T23:18:00.000+01:00</published>
     <updated>2017-02-11T23:22:58.667+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Magician's Nephew</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3109,7 +3109,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-07-26T20:18:00.002+02:00</published>
     <updated>2016-07-26T20:18:44.117+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Wonder</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3141,7 +3141,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-07-26T20:16:00.000+02:00</published>
     <updated>2016-07-26T20:16:34.657+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Black Count</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3171,7 +3171,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-05-16T08:45:00.002+02:00</published>
     <updated>2016-05-16T08:45:38.280+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Dispossessed</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3201,7 +3201,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-04-30T17:25:00.001+02:00</published>
     <updated>2016-04-30T17:27:42.518+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>An Innocent Client</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3231,7 +3231,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-04-30T17:20:00.000+02:00</published>
     <updated>2016-04-30T17:20:02.404+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Purity</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3267,7 +3267,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-03-31T13:11:00.003+02:00</published>
     <updated>2016-04-07T08:52:42.031+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>La rivière à l'envers</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3301,7 +3301,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-03-31T13:03:00.003+02:00</published>
     <updated>2021-04-18T19:52:18.659+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Lady Chatterley's Lover</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3334,7 +3334,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-01-25T19:05:00.005+01:00</published>
     <updated>2016-03-31T13:19:05.570+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Pattern Recognition</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3366,7 +3366,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2016-01-10T22:35:00.000+01:00</published>
     <updated>2016-03-31T13:20:13.612+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Peripheral</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3396,7 +3396,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-11-15T14:56:00.002+01:00</published>
     <updated>2016-03-31T13:20:30.862+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Tripwire</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3426,7 +3426,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-11-14T22:57:00.000+01:00</published>
     <updated>2016-03-31T13:22:13.806+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Lolita</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3456,7 +3456,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-09-10T08:59:00.002+02:00</published>
     <updated>2016-03-31T13:22:36.324+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Wolves Eat Dogs</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3486,7 +3486,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-09-06T16:52:00.000+02:00</published>
     <updated>2016-03-31T13:22:49.040+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Small World</title>
     <content type='html'>
       <br />
@@ -3520,7 +3520,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-08-17T13:05:00.000+02:00</published>
     <updated>2016-03-31T13:23:43.939+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Comment parler des livres que l'on n'a pas lus ?</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3553,7 +3553,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-08-17T13:00:00.000+02:00</published>
     <updated>2016-05-16T08:53:58.233+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Satanic Verses</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3585,7 +3585,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-07-11T21:41:00.002+02:00</published>
     <updated>2016-05-16T08:50:24.629+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Die Trying</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3619,7 +3619,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-07-04T15:01:00.001+02:00</published>
     <updated>2016-05-16T08:55:41.133+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Killing Floor</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3654,7 +3654,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-07-04T14:59:00.002+02:00</published>
     <updated>2016-05-16T08:55:20.143+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Survivor</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3691,7 +3691,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-05-16T10:52:00.001+02:00</published>
     <updated>2016-05-16T08:51:03.674+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Wanted Man</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3723,7 +3723,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-05-16T10:47:00.000+02:00</published>
     <updated>2016-05-16T08:51:32.004+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Hard Way</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3753,7 +3753,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-05-03T10:23:00.001+02:00</published>
     <updated>2016-05-16T08:51:43.336+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Slaughterhouse-Five</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3784,7 +3784,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-03-23T22:41:00.001+01:00</published>
     <updated>2018-09-24T17:24:33.856+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Left Hand of Darkness</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3815,7 +3815,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-03-16T22:33:00.000+01:00</published>
     <updated>2016-05-16T08:52:14.518+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Murder of Roger Ackroyd</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3847,7 +3847,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2015-02-10T21:37:00.001+01:00</published>
     <updated>2016-05-16T08:52:26.962+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>V.</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3877,7 +3877,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2014-10-09T22:06:00.001+02:00</published>
     <updated>2016-05-16T08:52:42.137+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Pilgrim</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3907,7 +3907,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2014-09-13T09:15:00.002+02:00</published>
     <updated>2016-05-16T08:52:55.642+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Last Ringbearer</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3938,7 +3938,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2014-09-06T09:48:00.001+02:00</published>
     <updated>2016-05-16T08:53:11.523+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>La Formule de Dieu</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -3968,7 +3968,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2014-02-01T22:03:00.000+01:00</published>
     <updated>2016-05-16T08:53:23.680+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Brothers Karamazov</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -4002,7 +4002,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2014-01-09T09:24:00.001+01:00</published>
     <updated>2015-07-11T22:05:21.977+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Heartbreaking Work of Staggering Genius</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -4060,7 +4060,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2013-12-01T22:00:00.000+01:00</published>
     <updated>2015-07-11T22:12:24.755+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Le livre du rire et de l'oubli</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -4091,7 +4091,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2013-08-24T16:00:00.000+02:00</published>
     <updated>2015-07-12T12:12:04.245+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Hippopotamus</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -4138,7 +4138,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2013-07-05T19:20:00.000+02:00</published>
     <updated>2015-07-11T22:07:09.644+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Executive Orders</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -4169,7 +4169,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2013-06-10T22:52:00.002+02:00</published>
     <updated>2016-12-13T17:22:55.360+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>L'amour au temps de choléra</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -4208,7 +4208,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2013-02-23T10:08:00.002+01:00</published>
     <updated>2016-12-13T17:23:18.115+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Tom Sawyer</title>
     <content type='html'>
       <img class="bookCover" border="0"
@@ -4242,7 +4242,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2013-02-12T22:10:00.001+01:00</published>
     <updated>2016-12-13T17:23:35.331+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Mysterious Flame of Queen Loana</title>
     <content type='html'>
       <img class="bookCover" border="0"
@@ -4282,7 +4282,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2012-12-28T12:24:00.000+01:00</published>
     <updated>2016-12-13T17:23:46.098+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Adventure of English</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -4324,7 +4324,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2012-11-30T10:47:00.000+01:00</published>
     <updated>2016-12-13T17:23:59.168+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Worm Ouroboros</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -4363,7 +4363,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2012-10-01T22:24:00.000+02:00</published>
     <updated>2016-12-13T17:24:18.978+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Crime and Punishment</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -4408,7 +4408,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2012-08-28T15:54:00.000+02:00</published>
     <updated>2016-12-13T17:24:29.384+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Frankenstein</title>
     <content type='html'>
       <img class="bookCover" border="0"
@@ -4437,7 +4437,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2012-07-17T22:19:00.003+02:00</published>
     <updated>2016-12-13T17:24:39.326+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Just My Type</title>
     <content type='html'>
       <img class="bookCover" border="0"
@@ -4467,7 +4467,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2012-06-01T22:34:00.000+02:00</published>
     <updated>2016-12-13T17:24:48.908+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Great Gatsby</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -4497,7 +4497,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2012-03-07T20:49:00.003+01:00</published>
     <updated>2016-12-13T17:24:59.013+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Gold Coast</title>
     <content type='html'>
       <img class="bookCover" border="0"
@@ -4525,7 +4525,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2012-01-25T11:31:00.000+01:00</published>
     <updated>2016-12-13T17:25:09.118+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Descent of Alette</title>
     <content type='html'>
       <img class="bookCover" border="0"
@@ -4562,7 +4562,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2012-01-25T11:24:00.001+01:00</published>
     <updated>2012-01-25T11:24:01.550+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Les Trois Mousquetaires</title>
     <content type='html'>
       <p>Les Trois Mousquetaires, Alexandre Dumas</p>
@@ -4588,7 +4588,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2011-07-20T11:20:00.000+02:00</published>
     <updated>2011-07-20T11:20:14.461+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Singing Sword</title>
     <content type='html'>
       <p>The Singing Sword, Jack Whyte</p>
@@ -4614,7 +4614,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2011-07-20T11:13:00.000+02:00</published>
     <updated>2011-07-20T11:13:41.039+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Skystone</title>
     <content type='html'>
       <p>The Skystone, Jack Whyte</p>
@@ -4642,7 +4642,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2011-07-20T11:10:00.000+02:00</published>
     <updated>2011-07-20T11:10:13.267+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Moby-Dick</title>
     <content type='html'>
       <p>Moby-Dick, Herman Melville</p>
@@ -4674,7 +4674,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2011-02-16T10:52:00.000+01:00</published>
     <updated>2011-02-16T10:52:12.078+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Ravage</title>
     <content type='html'>
       <p>Ravage, René Barjavel</p>
@@ -4701,7 +4701,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2011-02-03T16:53:00.000+01:00</published>
     <updated>2011-02-03T16:53:50.677+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Coders at Work</title>
     <content type='html'>
       <p>Coders at Work, Peter Siebel</p>
@@ -4727,7 +4727,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2011-02-03T16:51:00.000+01:00</published>
     <updated>2011-02-03T16:51:07.639+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Le Comte de Monte Cristo</title>
     <content type='html'>
       <p>Le Comte de Monte Cristo, Alexandre Dumas</p>
@@ -4763,7 +4763,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2010-09-12T20:33:00.001+02:00</published>
     <updated>2010-09-12T20:33:42.368+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Stars' Tennis Balls</title>
     <content type='html'>
       <p>The Stars' Tennis Balls, Stephen Fry</p>
@@ -4789,7 +4789,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2010-07-17T14:48:00.001+02:00</published>
     <updated>2015-07-12T12:10:44.305+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Le Retrait</title>
     <content type='html'>
       <p>Le Retrait, Frédéric Moitel</p>
@@ -4819,7 +4819,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2010-07-07T14:44:00.000+02:00</published>
     <updated>2010-07-07T14:44:33.794+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Girl Who Kicked the Hornets' Nest</title>
     <content type='html'>
       <p>The Girl Who Kicked the Hornets' Nest, Stieg Larsson, tr. Reg Keeland</p>
@@ -4845,7 +4845,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2010-07-07T14:43:00.000+02:00</published>
     <updated>2010-07-07T14:43:29.088+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Girl Who Played with Fire</title>
     <content type='html'>
       <p>The Girl Who Played with Fire, Stieg Larsson, tr. Reg Keeland</p>
@@ -4871,7 +4871,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2010-02-17T11:16:00.001+01:00</published>
     <updated>2010-07-07T14:43:26.468+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Girl With the Dragon Tattoo</title>
     <content type='html'>
       <p>The Girl With the Dragon Tattoo, Stieg Larsson, tr. Reg Keeland</p>
@@ -4897,7 +4897,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-12-01T08:58:00.000+01:00</published>
     <updated>2009-12-01T08:58:21.108+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Crying of Lot 49</title>
     <content type='html'>
       <p>The Crying of Lot 49, Thomas Pynchon</p>
@@ -4921,7 +4921,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-11-29T21:54:00.002+01:00</published>
     <updated>2009-11-29T21:55:44.340+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Mason &amp; Dixon</title>
     <content type='html'>
       <p>Mason &amp;amp; Dixon, Thomas Pynchon</p>
@@ -4946,7 +4946,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-08-04T15:07:00.008+02:00</published>
     <updated>2009-12-24T06:23:25.961+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Blank Slate</title>
     <content type='html'>
       <p>The Blank Slate, Steven Pinker</p>
@@ -4986,7 +4986,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-06-05T14:21:00.000+02:00</published>
     <updated>2009-06-05T14:21:04.725+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Hide and Seek</title>
     <content type='html'>
       <p>Hide and Seek, Ian Rankin</p>
@@ -5015,7 +5015,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-06-05T14:16:00.000+02:00</published>
     <updated>2009-06-05T14:16:42.662+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Unnatural Causes</title>
     <content type='html'>
       <p>Unnatural Causes, P.D. James</p>
@@ -5044,7 +5044,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-04-14T22:40:00.000+02:00</published>
     <updated>2009-04-14T22:40:22.511+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Runaway Jury</title>
     <content type='html'>
       <p>The Runaway Jury, John Grisham</p>
@@ -5069,7 +5069,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-04-14T22:38:00.000+02:00</published>
     <updated>2009-04-14T22:38:27.581+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Le Royaume de la paix</title>
     <content type='html'>
       <p>Le Royaume de la paix, Frédéric Moitel</p>
@@ -5108,7 +5108,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-04-14T22:27:00.000+02:00</published>
     <updated>2009-04-14T22:27:14.230+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harry Potter et les reliques de la mort</title>
     <content type='html'>
       <p>Harry Potter et les reliques de la mort, Jean-Francois Ménard</p>
@@ -5139,7 +5139,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-09-03T22:12:00.001+02:00</published>
     <updated>2008-09-03T22:26:13.075+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Next</title>
     <content type='html'>
       <p>Next, Michael Crichton</p>
@@ -5167,7 +5167,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-09-03T22:12:00.000+02:00</published>
     <updated>2021-12-04T12:11:21.787+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>L'insoutenable légèreté de l'être</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -5199,7 +5199,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-06-29T10:10:00.001+02:00</published>
     <updated>2008-06-29T10:10:33.231+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Inside the Tornado, Geoffrey Moore</title>
     <content type='html'>
       <p>Inside the Tornado, Geoffrey Moore</p>
@@ -5232,7 +5232,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-04-07T05:56:00.002+02:00</published>
     <updated>2008-04-07T06:14:56.611+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Crossing the Chasm</title>
     <content type='html'>
       <p>Crossing the Chasm: Marketing and Selling High-Tech Products to Mainstream Customers,
@@ -5267,7 +5267,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-03-01T15:33:00.007+01:00</published>
     <updated>2008-04-07T06:17:45.311+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Liaisons dangereuses</title>
     <content type='html'>
       <p>Liaisons dangereuses, Choderlos de Laclos</p>
@@ -5302,7 +5302,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-01-13T12:03:00.000+01:00</published>
     <updated>2008-01-14T15:38:40.271+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Trois jours chez ma mère</title>
     <content type='html'>
       <p>Trois jours chez ma mère - François Weyergans</p>
@@ -5328,7 +5328,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-12-19T11:13:00.000+01:00</published>
     <updated>2007-12-19T11:19:49.492+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Ocalone w Tłumaczeniu</title>
     <content type='html'>
       <p>Ocalone w T&amp;#0322;umaczeniu, Stanis&amp;#0322;aw Bara&amp;#0324;czak</p>
@@ -5367,7 +5367,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-12-02T19:13:00.001+01:00</published>
     <updated>2007-12-02T19:29:18.882+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Son of the Circus</title>
     <content type='html'>
       <p>A Son of the Circus, John Irving</p>
@@ -5400,7 +5400,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-05-29T19:18:00.001+02:00</published>
     <updated>2008-04-07T06:21:47.419+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harry Potter et le Prince de sang-mêlé</title>
     <content type='html'>
       <p>Harry Potter et le Prince de sang-mêlé, J.K. Rowling, tr. Jean-François Ménard.</p>
@@ -5457,7 +5457,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-04-17T19:16:00.001+02:00</published>
     <updated>2008-04-07T06:22:56.394+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Cider House Rules</title>
     <content type='html'>
       <p>The Cider House Rules, John Irving</p>
@@ -5497,7 +5497,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-07-23T21:49:00.001+02:00</published>
     <updated>2008-04-07T06:25:10.335+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>L'oeuvre au noir</title>
     <content type='html'>
       <p>L'oeuvre au noir, Marguerite Yourcenar</p>
@@ -5535,7 +5535,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-07-09T12:25:00.000+02:00</published>
     <updated>2006-07-11T05:59:47.983+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harold Pinter: Complete works vol. 1</title>
     <content type='html'>
       <p>Complete works, vol.1, Harold Pinter</p>
@@ -5566,7 +5566,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-06-17T10:56:00.000+02:00</published>
     <updated>2006-06-17T10:59:56.110+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Our Man in Havana</title>
     <content type='html'>
       <p>Our Man in Havana, Graham Greene</p>
@@ -5591,7 +5591,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-05-24T08:30:00.000+02:00</published>
     <updated>2006-05-24T08:37:46.550+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Short History of Nearly Everything</title>
     <content type='html'>
       <p>A Short History of Nearly Everything, Bill Bryson</p>
@@ -5623,7 +5623,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-05-09T12:09:00.000+02:00</published>
     <updated>2006-05-09T12:10:56.696+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Age of Reason</title>
     <content type='html'>
       <p>Age of Reason, Thomas Payne</p>
@@ -5683,7 +5683,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-02-11T18:15:00.000+01:00</published>
     <updated>2006-02-11T18:17:42.496+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Interpretation of Dreams</title>
     <content type='html'>
       <p>Interpretation of Dreams, Freud, tr. James Strachey</p>
@@ -5724,7 +5724,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-01-22T10:30:00.000+01:00</published>
     <updated>2006-01-22T10:51:07.720+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Endurance</title>
     <content type='html'>
       <p>The Endurance, Shackleton's Legendary Antarctic Expedition, Caroline Alexander</p>
@@ -5764,7 +5764,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-01-07T18:50:00.000+01:00</published>
     <updated>2006-02-13T12:44:48.200+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Quo Vadis</title>
     <content type='html'>
       <p>Quo Vadis, Henryk Sienkiewicz, tr. Jeremiah Curtin</p>
@@ -5808,7 +5808,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-12-03T17:58:00.000+01:00</published>
     <updated>2005-12-03T18:20:24.720+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Neuromancer</title>
     <content type='html'>
       <p>Neuromancer, William Gibson</p>
@@ -5845,7 +5845,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-11-23T10:53:00.000+01:00</published>
     <updated>2018-01-04T19:19:27.676+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Oryx and Crake</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -5889,7 +5889,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-11-10T18:49:00.000+01:00</published>
     <updated>2005-11-10T18:49:39.353+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Pelagie-la-Charette</title>
     <content type='html'>
       <p>P&amp;eacute;lagie-la-Charette, Antonine Maillet</p>
@@ -5926,7 +5926,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-11-01T10:02:00.000+01:00</published>
     <updated>2018-09-06T19:26:32.425+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Fine Balance</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -5973,7 +5973,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-09-21T10:53:00.000+02:00</published>
     <updated>2005-11-02T09:53:05.756+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harry Potter et l'ordre du phénix</title>
     <content type='html'>
       <p>Harry Potter et l'ordre du ph&amp;eacute;nix, J.K. Rowling, tr. Jean-Fran&amp;ccedil;ois
@@ -6009,7 +6009,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-09-17T10:45:00.000+02:00</published>
     <updated>2005-09-17T11:04:24.040+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Watermark 2004</title>
     <content type='html'>
       <p>Watermark, MA Creative Writing Bath Spa University College 2004, Pridy, R., ed.</p>
@@ -6041,7 +6041,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-07-22T08:32:00.000+02:00</published>
     <updated>2005-07-22T08:38:59.296+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Classical and Christian Ideas in English Renaissance Poetry</title>
     <content type='html'>
       <p>Classical and Christian Ideas in English Renaissance Poetry, Isabel Rivers</p>
@@ -6073,7 +6073,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-05-20T18:03:00.000+02:00</published>
     <updated>2005-05-20T18:03:00.220+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harry Potter et La Coupe de Feu</title>
     <content type='html'>
       <p>Harry Potter et La Coupe de Feu, J.K. Rowling, tr. Jean-Fran&amp;ccedil;ois
@@ -6105,7 +6105,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-04-30T12:00:00.000+02:00</published>
     <updated>2005-04-30T12:06:01.046+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>An Instance of the Fingerpost</title>
     <content type='html'>
       <p>An Instance of the Fingerpost, Iain Pears</p>
@@ -6138,7 +6138,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-04-23T10:23:00.000+02:00</published>
     <updated>2005-04-23T10:28:52.170+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harry Potter et le prisonnier d'Azkaban</title>
     <content type='html'>Harry Potter et le prisonnier d'Azkaban, J. K. Rowling, tr. Jean-François
       Ménard
@@ -6168,7 +6168,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-04-11T20:03:00.000+02:00</published>
     <updated>2005-04-11T20:07:02.393+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harry Potter et la chambre de secrets</title>
     <content type='html'>Harry Potter et la chambre de secrets, J. K. Rowling, tr. Jean-François
       Ménard
@@ -6197,7 +6197,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-04-02T19:23:00.000+02:00</published>
     <updated>2005-04-07T11:19:02.933+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Harry Potter à l'école des sorciers</title>
     <content type='html'>Harry Potter à l'école des sorciers, J. K. Rowling, tr. Jean-François
       Ménard
@@ -6240,7 +6240,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-03-03T09:42:00.000+01:00</published>
     <updated>2005-03-03T10:21:52.776+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Dilbert Principle</title>
     <content type='html'>The Dilbert Principle, Scott Adams
       - Reading this just made me realise what a good writer Dave Barry actually is. Okay: Scott
@@ -6272,7 +6272,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-03-01T14:26:00.000+01:00</published>
     <updated>2005-03-01T14:32:52.826+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Green Grass, Running Water</title>
     <content type='html'>Green Grass, Running Water, Thomas King
       I feel so relieved to have finally read a good, postmodern book in a lit course. Ok: it's a
@@ -6298,7 +6298,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-22T09:06:00.000+01:00</published>
     <updated>2005-02-22T09:13:07.723+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Obasan</title>
     <content type='html'>Obasan, Joy Kogawa
       I feel terrible. It's not only that the story of Japanese Canadians during WWII is so sad, but
@@ -6328,7 +6328,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-10T09:45:00.000+01:00</published>
     <updated>2005-02-10T09:54:43.840+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Pélagie</title>
     <content type='html'>Pélagie: The Return to Acadie, Antonine Maillet, tr. Philip Stratford
       - Although I didn't enjoy the story that much, it made me cry at the end. Why? I think it was
@@ -6356,7 +6356,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T18:20:00.000+01:00</published>
     <updated>2005-02-09T18:23:50.180+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Double-Hook</title>
     <content type='html'>The Double-Hook, Sheila Watson - Warped, extremely bleak,
       (Subarctic-?)Western-Canadian fiction. I found this very difficult and slow, but that's all
@@ -6383,7 +6383,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T18:16:00.000+01:00</published>
     <updated>2005-02-09T18:20:10.733+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Barometer Rising</title>
     <content type='html'>Barometer Rising, Hugh Maclennan
       - Very good, Eastern-Canadian fiction! This is a book with a very engaging narrative, set to
@@ -6412,7 +6412,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T18:13:00.000+01:00</published>
     <updated>2005-02-09T18:16:07.513+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Tay John</title>
     <content type='html'>Tay John, Howard O'Hagan
       - Somewhat good, Western-Canadian fiction. This Tay John is hard to forget. And some very
@@ -6439,7 +6439,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T18:12:00.000+01:00</published>
     <updated>2005-02-09T18:13:43.596+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Grain</title>
     <content type='html'>Grain, Robert Stead
       - Somewhat bleak, prairie-Canadian fiction. Look: it seems to me like a book with good
@@ -6463,7 +6463,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T18:10:00.000+01:00</published>
     <updated>2005-02-09T18:12:14.130+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Man in Full</title>
     <content type='html'>A Man in Full, Tom Wolfe
       - Extremely good. My parents say it's written too much like he was hunting for a movie deal. I
@@ -6490,7 +6490,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T18:06:00.000+01:00</published>
     <updated>2005-02-09T18:10:17.890+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Dave Barry Does Japan</title>
     <content type='html'>Dave Barry Does Japan, by Margaret Atwood
       - I like Dave Barry, and I recommend this one. One interesting thing is that the Hiroshima
@@ -6519,7 +6519,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T18:03:00.000+01:00</published>
     <updated>2005-02-09T18:06:17.903+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Anna Karenina</title>
     <content type='html'>Anna Karenina, Tolstoy, tr. ?
       - Read this in English. It's very good. A good, solid narrative. I am branding it a comedy,
@@ -6545,7 +6545,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:59:00.000+01:00</published>
     <updated>2005-02-09T18:03:21.436+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The DaVinci Code</title>
     <content type='html'>The DaVinci Code, Dan Brown
       - That gnostic stuff is interesting, although my friends who had read about gnosticism were
@@ -6572,7 +6572,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:34:00.000+01:00</published>
     <updated>2005-02-09T17:59:50.686+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Les Cinq personnes que j'ai rencontré là-haut</title>
     <content type='html'>Les Cinq personnes que j'ai rencontré là-haut, Mitch Albom, tr. Edith
       Soonckindt
@@ -6597,7 +6597,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:31:00.000+01:00</published>
     <updated>2005-02-09T17:34:47.460+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>La Disparition</title>
     <content type='html'>La Disparition, Georges Perec
       - This is one of those books that people advise you not to read. You see: it's based on a
@@ -6624,7 +6624,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:29:00.000+01:00</published>
     <updated>2005-02-09T17:31:01.853+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Widow for One Year</title>
     <content type='html'>A Widow for One Year, John Irving
       - I think this is the first Irving I've read cover to cover. Liked it. A bit jealous of the
@@ -6649,7 +6649,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:25:00.000+01:00</published>
     <updated>2005-02-09T17:29:35.993+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Memoires d'Hadrien</title>
     <content type='html'>Memoires d'Hadrien, Marguerite Yourcenar
       - This is solid as a rock, and brilliant as a diamond. It is crystal clear, and flowing-hot
@@ -6677,7 +6677,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:23:00.000+01:00</published>
     <updated>2005-02-09T17:25:22.626+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Living to Tell the Tale</title>
     <content type='html'>Living to Tell the Tale, Garcìa Marquez, tr. E. Grossman
       - Ok story. It's funny that even in an autobiography Marquez still uses his magic realism. Not
@@ -6702,7 +6702,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:20:00.000+01:00</published>
     <updated>2005-02-09T18:26:52.630+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Confessions of an English Opium Eater</title>
     <content type='html'>Confessions of an English Opium Eater, Thomas De Quincey
       - I have rarely read anything this hard. It's funny, if I know something's hard in advance, I
@@ -6730,7 +6730,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:19:00.000+01:00</published>
     <updated>2005-02-09T17:20:16.930+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Communist Manifesto</title>
     <content type='html'>The Communist Manifesto, Marx and Engels
       - I was curious.</content>
@@ -6754,7 +6754,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:15:00.000+01:00</published>
     <updated>2005-02-09T17:19:13.500+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Turn of the Screw</title>
     <content type='html'>The Turn of the Screw, Henry James
       (third time)
@@ -6783,7 +6783,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:12:00.000+01:00</published>
     <updated>2005-02-09T17:15:50.820+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Life of Pi</title>
     <content type='html'>The Life of Pi, Yann Martel
       - This thing deserves that prize that it got. From the reaction I had upon finishing it, I
@@ -6812,7 +6812,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T17:09:00.000+01:00</published>
     <updated>2005-02-09T17:12:22.466+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Aspern Papers</title>
     <content type='html'>The Aspern Papers, Henry James
       - For a long time, I've had this book, which accompanies "The Turn of the Screw" in the
@@ -6839,7 +6839,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T16:56:00.000+01:00</published>
     <updated>2005-02-09T16:58:59.010+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>La Metamorphose</title>
     <content type='html'>La Metamorphose, Kafka
       - Once, hungover, I read half of this in English at a friend's house. This time I read it in
@@ -6866,7 +6866,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T16:50:00.000+01:00</published>
     <updated>2005-02-09T16:55:59.806+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Solaris</title>
     <content type='html'>Solaris, Stanislaw Lem
       - This is the second book I got in order to practice reading in Polish. Fucking incredible! I
@@ -6896,7 +6896,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T16:49:00.000+01:00</published>
     <updated>2005-02-09T17:08:56.730+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Lady and the Monk</title>
     <content type='html'>The Lady and the Monk, Pico Iyer
       - This is pretty good, light reading of Pico's experience in Japan. Pretty much everything
@@ -6920,7 +6920,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T16:48:00.000+01:00</published>
     <updated>2005-02-09T16:50:44.413+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Kongres Futurologiczny</title>
     <content type='html'>Kongres Futurologiczny, Stanislaw Lem
       - This is the first of two books I got in order to practice reading in Polish. I found it
@@ -6947,7 +6947,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T16:39:00.000+01:00</published>
     <updated>2005-02-09T16:47:58.766+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Master and Margerita</title>
     <content type='html'>The Master and Margerita, Mikhail Bulgakhov
       - An intense fantasy. A good one. One where even Satan turns out sympathetic. A plot entangled
@@ -6974,7 +6974,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T14:21:00.001+01:00</published>
     <updated>2009-08-06T11:23:29.439+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Language Instinct</title>
     <content type='html'>The Language Instinct, Steven Pinker
       - Read this alongside my course in linguistics, and found it much more entertaining and much
@@ -7000,7 +7000,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-09T14:18:00.000+01:00</published>
     <updated>2005-02-09T14:21:23.333+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Cent Ans de Solitude</title>
     <content type='html'>Cent Ans de Solitude, Gabriel Garcìa Marquez
       - The "magical realism" is surprising yet somehow familiar. Incredibly, the story shifts from
@@ -7026,7 +7026,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-08T12:12:00.000+01:00</published>
     <updated>2010-11-18T12:15:17.318+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Into Thin Air</title>
     <content type='html'>
       <p>Into Thin Air, Jon Krakauer</p>
@@ -7050,7 +7050,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T18:49:00.000+01:00</published>
     <updated>2005-02-07T18:52:36.816+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Idiot</title>
     <content type='html'>The Idiot, Fyodor Dostoyevsky
       - I read this knowing that some critics maintain that Conrad could not have created Stevie in
@@ -7077,7 +7077,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T18:46:00.000+01:00</published>
     <updated>2005-02-07T18:49:21.863+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Tom Jones</title>
     <content type='html'>Tom Jones, Henry Fielding
       - I read this because Frye often calls it "the perfect novel". I read it expecting "the
@@ -7104,7 +7104,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T16:23:00.000+01:00</published>
     <updated>2005-02-10T16:33:28.456+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Discovery of Heaven</title>
     <content type='html'>Discovery of Heaven, Harry Mulisch, tr. Paul Vincent
       - Definitely not what I expected. I expected them to discover Heaven!
@@ -7133,7 +7133,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:31:00.000+01:00</published>
     <updated>2005-02-07T18:46:13.683+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Their Eyes Were Watching God</title>
     <content type='html'>Their Eyes Were Watching God, Zora Neale Hurston
       (second time)
@@ -7159,7 +7159,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:30:00.000+01:00</published>
     <updated>2005-02-07T14:31:48.436+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Long Day's Journey into Night</title>
     <content type='html'>Long Day's Journey into Night, Eugene O'Neill
       (second time)
@@ -7186,7 +7186,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:27:00.000+01:00</published>
     <updated>2005-02-07T14:30:12.230+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Grapes of Wrath</title>
     <content type='html'>The Grapes of Wrath, John Steinbeck
       - Loved it while reading it: extremely well-told; both colourful and profound, moving,
@@ -7212,7 +7212,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:26:00.000+01:00</published>
     <updated>2005-02-07T14:27:50.466+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Age of Innocence</title>
     <content type='html'>The Age of Innocence, Edit Wharton
       - an American novel mocking pompous folk. Unfortunately, I found the novel itself somewhat
@@ -7236,7 +7236,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:25:00.000+01:00</published>
     <updated>2005-02-07T14:26:33.146+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>In Our Time</title>
     <content type='html'>In Our Time, Ernest Hemingway
       - bleak, disconnected. This is apparently intentional, and, yes, there are some powerful
@@ -7261,7 +7261,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:23:00.000+01:00</published>
     <updated>2005-02-07T14:25:11.736+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Les Rois Maudits 6: Le Lis et Le Lion</title>
     <content type='html'>Les Rois Maudits 6: Le Lis et Le Lion, Maurice Druon
       - It's at this point that the story must fall prey to history; by the time the real events
@@ -7287,7 +7287,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:21:00.000+01:00</published>
     <updated>2005-02-07T14:23:49.973+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Les Rois Maudits 5: La Louve de France</title>
     <content type='html'>Les Rois Maudits: La Louve de France, Maurice Druon
       - It's at this point in the series that it becomes difficult to swallow how often we are asked
@@ -7314,7 +7314,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:18:00.000+01:00</published>
     <updated>2005-02-07T14:20:15.816+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Les Rois Maudits 4: La Loi des Mâles</title>
     <content type='html'>Les Rois Maudits 4: La Loi des Mâles, Maurice Druon
       - exciting, tantalising, fast-paced; good reading</content>
@@ -7338,7 +7338,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:16:00.000+01:00</published>
     <updated>2005-02-07T14:18:54.766+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>La Symphonie Pastorale</title>
     <content type='html'>La Symphonie Pastorale, André Gide
       - I loved Les Faux Monnayeurs. Here, Gide again explicitly uses a textbook "technique" to tell
@@ -7364,7 +7364,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:15:00.000+01:00</published>
     <updated>2005-02-07T14:16:36.210+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Les Rois Maudits 3: Poisons de la Couronne</title>
     <content type='html'>Les Rois Maudits 3: Poisons de la Couronne, Maurice Druon
       - engaging, fast-paced story; one learns a little history to boot</content>
@@ -7388,7 +7388,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:13:00.001+01:00</published>
     <updated>2005-02-07T14:15:10.536+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Love and Longing in Bombay</title>
     <content type='html'>Love and Longing in Bombay, Vikram Chandra
       - non-closured and haunting</content>
@@ -7412,7 +7412,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:13:00.000+01:00</published>
     <updated>2005-02-07T14:13:50.343+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Les Rois Maudits 2: La Reine Etranglée</title>
     <content type='html'>Les Rois Maudits 2: La Reine Etranglée, Maurice Druon</content>
     <link rel='edit' type='application/atom+xml'
@@ -7435,7 +7435,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:12:00.000+01:00</published>
     <updated>2005-02-07T14:13:16.686+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Les Confessions I - IV</title>
     <content type='html'>Les Confessions I - IV, J-J. Rousseau</content>
     <link rel='edit' type='application/atom+xml'
@@ -7458,7 +7458,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:11:00.000+01:00</published>
     <updated>2005-02-07T14:12:44.956+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Poetry: T.S. Eliot</title>
     <content type='html'>From T.S. Eliot - Selected Poetry</content>
     <link rel='edit' type='application/atom+xml'
@@ -7480,7 +7480,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:08:00.000+01:00</published>
     <updated>2005-02-07T14:11:49.713+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Stories by Katherine Mansfield</title>
     <content type='html'>At the Bay
       The Garden Party
@@ -7505,7 +7505,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:07:00.000+01:00</published>
     <updated>2005-02-07T14:08:31.493+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Women in Love</title>
     <content type='html'>Women in Love, D.H. Lawrence
       (second time)</content>
@@ -7528,7 +7528,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:06:00.000+01:00</published>
     <updated>2005-02-07T14:07:54.516+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Ulysses</title>
     <content type='html'>Ulysses, James Joyce
       (second time)</content>
@@ -7551,7 +7551,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:05:00.000+01:00</published>
     <updated>2005-02-07T14:06:03.420+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Lord of the Flies</title>
     <content type='html'>Lord of the Flies, William Golding</content>
     <link rel='edit' type='application/atom+xml'
@@ -7573,7 +7573,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2005-02-07T14:04:00.000+01:00</published>
     <updated>2005-02-07T14:05:38.940+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Journal d'un Ti-Mé</title>
     <content type='html'>Journal d'un Ti-Mé, Claude Meunier</content>
     <link rel='edit' type='application/atom+xml'
@@ -7596,7 +7596,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-21T16:03:00.001+02:00</published>
     <updated>2004-10-21T16:03:55.450+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Les Rois Maudits 1: Le Roi de Fer</title>
     <content type='html'>Les Rois Maudits 1: Le Roi de Fer, Maurice Druon</content>
     <link rel='edit' type='application/atom+xml'
@@ -7619,7 +7619,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-21T16:03:00.000+02:00</published>
     <updated>2004-10-21T16:03:25.053+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>L'Abyssin</title>
     <content type='html'>L'Abyssin, Jean-Christophe Rufin</content>
     <link rel='edit' type='application/atom+xml'
@@ -7641,7 +7641,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-21T16:02:00.000+02:00</published>
     <updated>2004-10-21T16:02:57.450+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Honourable Schoolboy</title>
     <content type='html'>The Honourable Schoolboy, John Le Carr&amp;eacute;</content>
     <link rel='edit' type='application/atom+xml'
@@ -7664,7 +7664,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-21T15:59:00.000+02:00</published>
     <updated>2004-10-21T15:59:29.036+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Spire</title>
     <content type='html'>The Spire, William Golding
       (f. good)</content>
@@ -7687,7 +7687,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-21T15:55:00.001+02:00</published>
     <updated>2004-10-21T15:55:50.436+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Inheritors</title>
     <content type='html'>The Inheritors, William Golding
       (f. good)</content>
@@ -7710,7 +7710,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-21T15:55:00.000+02:00</published>
     <updated>2004-10-21T15:55:22.346+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Heart of Darkness</title>
     <content type='html'>Heart of Darkness, Joseph Conrad</content>
     <link rel='edit' type='application/atom+xml'
@@ -7732,7 +7732,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-21T15:54:00.000+02:00</published>
     <updated>2004-10-21T15:54:34.496+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Poetry: W. B. Yeats</title>
     <content type='html'>A bunch of poems by William B. Yeats</content>
     <link rel='edit' type='application/atom+xml'
@@ -7754,7 +7754,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-21T15:53:00.000+02:00</published>
     <updated>2004-10-21T15:54:06.706+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>20 000 Lieues Sous Les Mers</title>
     <content type='html'>20 000 Lieues Sous Les Mers, Jules Verne</content>
     <link rel='edit' type='application/atom+xml'
@@ -7777,7 +7777,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-21T15:48:00.000+02:00</published>
     <updated>2004-10-21T15:49:11.496+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Good Soldier</title>
     <content type='html'>The Good Soldier, Ford Madox Ford
       (v. good)</content>
@@ -7800,7 +7800,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-20T15:53:00.000+02:00</published>
     <updated>2004-10-21T15:53:38.473+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Poetry: G. M. Hopkins</title>
     <content type='html'>A bunch of poetry and essays by Gerald Manley Hopkins</content>
     <link rel='edit' type='application/atom+xml'
@@ -7823,7 +7823,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-20T15:50:00.000+02:00</published>
     <updated>2004-10-21T15:53:00.013+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Poetry: Thomas Hardy</title>
     <content type='html'>A bunch of poems by Thomas Hardy</content>
     <link rel='edit' type='application/atom+xml'
@@ -7846,7 +7846,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T18:36:00.000+02:00</published>
     <updated>2004-10-14T18:38:26.290+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Danger Immediat</title>
     <content type='html'>Danger Immediat, Tom Clancy</content>
     <link rel='edit' type='application/atom+xml'
@@ -7868,7 +7868,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T18:34:00.000+02:00</published>
     <updated>2006-02-22T15:57:35.300+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Nice Work</title>
     <content type='html'>
       <p>Nice Work, David Lodge</p>
@@ -7894,7 +7894,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T18:30:00.000+02:00</published>
     <updated>2004-10-14T18:30:17.903+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Jude the Obscure</title>
     <content type='html'>Jude the Obscure, Thomas Hardy (repeat)</content>
     <link rel='edit' type='application/atom+xml'
@@ -7916,7 +7916,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T18:29:00.000+02:00</published>
     <updated>2004-10-14T18:29:26.770+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Howards End</title>
     <content type='html'>Howards End, E.M. Forster</content>
     <link rel='edit' type='application/atom+xml'
@@ -7938,7 +7938,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:38:00.000+02:00</published>
     <updated>2004-10-14T18:01:58.393+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Secret Agent</title>
     <content type='html'>The Secret Agent, Joseph Conrad</content>
     <link rel='edit' type='application/atom+xml'
@@ -7960,7 +7960,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:37:00.000+02:00</published>
     <updated>2004-10-14T17:38:09.846+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>La Nouvelle Helöise</title>
     <content type='html'>La Nouvelle Hel&amp;ouml;ise, J.J. Rousseau</content>
     <link rel='edit' type='application/atom+xml'
@@ -7983,7 +7983,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:36:00.000+02:00</published>
     <updated>2004-10-14T17:37:44.606+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Dubliners</title>
     <content type='html'>Dubliners, James Joyce</content>
     <link rel='edit' type='application/atom+xml'
@@ -8005,7 +8005,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:35:00.000+02:00</published>
     <updated>2004-10-14T17:35:57.326+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Anatomy of Criticism</title>
     <content type='html'>Anatomy of Criticism, Northrop Frye</content>
     <link rel='edit' type='application/atom+xml'
@@ -8028,7 +8028,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:34:00.001+02:00</published>
     <updated>2004-10-14T17:34:54.336+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>René</title>
     <content type='html'>Ren&amp;eacute;, Chateaubriand</content>
     <link rel='edit' type='application/atom+xml'
@@ -8050,7 +8050,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:34:00.000+02:00</published>
     <updated>2004-10-14T17:34:32.503+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Manon Lescaut</title>
     <content type='html'>Manon Lescaut, Abb&amp;eacute; Prevost</content>
     <link rel='edit' type='application/atom+xml'
@@ -8072,7 +8072,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:33:00.001+02:00</published>
     <updated>2005-05-12T10:36:30.560+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Rêveries d'un Promeneur Solitaire</title>
     <content type='html'>R&amp;ecirc;veries d'un Promeneur Solitaire, J.J. Rousseau</content>
     <link rel='edit' type='application/atom+xml'
@@ -8095,7 +8095,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:33:00.000+02:00</published>
     <updated>2004-10-14T17:33:21.440+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Othello</title>
     <content type='html'>Othello, Shakespeare</content>
     <link rel='edit' type='application/atom+xml'
@@ -8117,7 +8117,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:32:00.001+02:00</published>
     <updated>2004-10-14T17:32:57.000+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Women in Love</title>
     <content type='html'>Women in Love, DH Lawrence</content>
     <link rel='edit' type='application/atom+xml'
@@ -8139,7 +8139,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:32:00.000+02:00</published>
     <updated>2004-10-14T17:32:29.023+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Turn of the Screw</title>
     <content type='html'>The Turn of the Screw, Henry James (repeat)</content>
     <link rel='edit' type='application/atom+xml'
@@ -8162,7 +8162,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:31:00.000+02:00</published>
     <updated>2004-10-14T17:31:54.223+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The City of Yes</title>
     <content type='html'>The City of Yes, Peter Oliva</content>
     <link rel='edit' type='application/atom+xml'
@@ -8184,7 +8184,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:30:00.000+02:00</published>
     <updated>2004-10-14T17:30:59.673+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Geisha's Tale</title>
     <content type='html'>The Geisha's Tale, Arthur Golden</content>
     <link rel='edit' type='application/atom+xml'
@@ -8206,7 +8206,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:29:00.001+02:00</published>
     <updated>2004-10-14T17:30:38.696+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>War and Peace</title>
     <content type='html'>War and Peace, Leo Tolstoy</content>
     <link rel='edit' type='application/atom+xml'
@@ -8228,7 +8228,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:29:00.000+02:00</published>
     <updated>2004-10-14T17:29:41.156+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Alan Ginsberg: Poetry</title>
     <content type='html'>A bunch of poetry by Alan Ginsberg</content>
     <link rel='edit' type='application/atom+xml'
@@ -8251,7 +8251,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:28:00.002+02:00</published>
     <updated>2017-06-05T23:17:33.942+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Watership Down</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -8281,7 +8281,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:28:00.001+02:00</published>
     <updated>2004-10-14T17:29:12.790+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Sylvia Plath: Poetry</title>
     <content type='html'>A bunch of poetry by Sylvia Plath</content>
     <link rel='edit' type='application/atom+xml'
@@ -8304,7 +8304,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:28:00.000+02:00</published>
     <updated>2004-10-14T17:28:43.776+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Anne Sexton: Poetry</title>
     <content type='html'>A bunch of poetry by Anne Sexton</content>
     <link rel='edit' type='application/atom+xml'
@@ -8327,7 +8327,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:27:00.000+02:00</published>
     <updated>2004-10-14T17:28:03.166+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Tempest</title>
     <content type='html'>The Tempest, Shakespeare</content>
     <link rel='edit' type='application/atom+xml'
@@ -8349,7 +8349,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-14T17:26:00.000+02:00</published>
     <updated>2004-10-14T17:27:26.746+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Long Day's Journey into Night</title>
     <content type='html'>Long Day's Journey into Night, Euguene O'Neill</content>
     <link rel='edit' type='application/atom+xml'
@@ -8372,7 +8372,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:23:00.000+02:00</published>
     <updated>2004-10-12T18:23:53.130+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Magic for Marigold</title>
     <content type='html'>Magic for Marigold, L. M. Montgomery</content>
     <link rel='edit' type='application/atom+xml'
@@ -8394,7 +8394,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:22:00.000+02:00</published>
     <updated>2004-10-12T18:22:51.100+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Taming of the Shrew</title>
     <content type='html'>The Taming of the Shrew, Shakespeare</content>
     <link rel='edit' type='application/atom+xml'
@@ -8417,7 +8417,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:21:00.000+02:00</published>
     <updated>2004-10-12T18:21:52.730+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Member of the Wedding</title>
     <content type='html'>The Member of the Wedding, Carson McCullers</content>
     <link rel='edit' type='application/atom+xml'
@@ -8440,7 +8440,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:20:00.000+02:00</published>
     <updated>2004-10-12T18:20:59.873+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Native Son</title>
     <content type='html'>Native Son, Richard Wright</content>
     <link rel='edit' type='application/atom+xml'
@@ -8462,7 +8462,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:19:00.000+02:00</published>
     <updated>2004-10-12T18:19:43.650+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>King Lear</title>
     <content type='html'>King Lear, Shakespeare</content>
     <link rel='edit' type='application/atom+xml'
@@ -8484,7 +8484,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:17:00.001+02:00</published>
     <updated>2004-10-12T18:19:10.870+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Henry V</title>
     <content type='html'>Henry V, Shakespeare</content>
     <link rel='edit' type='application/atom+xml'
@@ -8506,7 +8506,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:17:00.000+02:00</published>
     <updated>2004-10-12T18:17:39.306+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Anne of Green Gables</title>
     <content type='html'>Anne of Green Gables, L. M. Montgomery</content>
     <link rel='edit' type='application/atom+xml'
@@ -8529,7 +8529,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:14:00.000+02:00</published>
     <updated>2004-10-12T18:16:48.573+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Great Canadian Animal Stories</title>
     <content type='html'>Great Canadian Animal Stories, Muriel Whitaker (Ed.)</content>
     <link rel='edit' type='application/atom+xml'
@@ -8552,7 +8552,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:13:00.000+02:00</published>
     <updated>2004-10-12T18:14:14.720+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Merchant of Venice</title>
     <content type='html'>The Merchant of Venice, Shakespeare</content>
     <link rel='edit' type='application/atom+xml'
@@ -8575,7 +8575,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:12:00.000+02:00</published>
     <updated>2004-10-12T18:13:18.006+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Their Eyes Were Watching God</title>
     <content type='html'>Their Eyes Were Watching God, Zora Neale Hurston</content>
     <link rel='edit' type='application/atom+xml'
@@ -8598,7 +8598,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:11:00.001+02:00</published>
     <updated>2004-10-12T18:12:05.846+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Jude the Obscure</title>
     <content type='html'>Jude the Obscure, Thomas Hardy</content>
     <link rel='edit' type='application/atom+xml'
@@ -8620,7 +8620,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-12T18:11:00.000+02:00</published>
     <updated>2004-10-12T18:11:21.083+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Daisy Miller</title>
     <content type='html'>Daisy Miller, Henry James</content>
     <link rel='edit' type='application/atom+xml'
@@ -8642,7 +8642,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:17:00.001+02:00</published>
     <updated>2004-10-01T17:18:00.000+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Skinny Legs and All</title>
     <content type='html'>Skinny Legs and All, Tom Robbins</content>
     <link rel='edit' type='application/atom+xml'
@@ -8665,7 +8665,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:17:00.000+02:00</published>
     <updated>2004-10-01T17:17:41.113+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Jitterbug Perfume</title>
     <content type='html'>Jitterbug Perfume, Tom Robbins</content>
     <link rel='edit' type='application/atom+xml'
@@ -8687,7 +8687,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:15:00.000+02:00</published>
     <updated>2004-10-01T17:15:57.203+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Foucault's Pendulum</title>
     <content type='html'>Foucault's Pendulum, Umberto Eco
       (second time. but when was the first time?!)</content>
@@ -8711,7 +8711,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:14:00.000+02:00</published>
     <updated>2004-10-01T17:14:59.096+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>She's Come Undone</title>
     <content type='html'>She's Come Undone, Wally Lamb</content>
     <link rel='edit' type='application/atom+xml'
@@ -8734,7 +8734,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:12:00.001+02:00</published>
     <updated>2004-10-01T17:12:49.746+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>King Rat</title>
     <content type='html'>King Rat, James Clavell</content>
     <link rel='edit' type='application/atom+xml'
@@ -8756,7 +8756,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:12:00.000+02:00</published>
     <updated>2004-10-01T17:12:25.373+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Shogun</title>
     <content type='html'>Shogun, James Clavell</content>
     <link rel='edit' type='application/atom+xml'
@@ -8778,7 +8778,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:11:00.000+02:00</published>
     <updated>2004-10-01T17:11:37.790+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Bonfire of the Vanities</title>
     <content type='html'>The Bonfire of the Vanities, Tom Wolfe</content>
     <link rel='edit' type='application/atom+xml'
@@ -8801,7 +8801,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:08:00.000+02:00</published>
     <updated>2004-10-01T17:08:29.696+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Poland</title>
     <content type='html'>Poland, James A. Michener</content>
     <link rel='edit' type='application/atom+xml'
@@ -8823,7 +8823,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:07:00.000+02:00</published>
     <updated>2004-10-01T17:08:03.773+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Jane Eyre</title>
     <content type='html'>Jane Eyre, Charlotte Brontë</content>
     <link rel='edit' type='application/atom+xml'
@@ -8845,7 +8845,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:05:00.000+02:00</published>
     <updated>2004-10-01T17:05:40.840+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Wide Sargasso Sea</title>
     <content type='html'>Wide Sargasso Sea, Jean Rhys</content>
     <link rel='edit' type='application/atom+xml'
@@ -8867,7 +8867,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:04:00.000+02:00</published>
     <updated>2004-10-01T17:05:10.003+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Remains of the Day</title>
     <content type='html'>The Remains of the Day, Kazuo Ishiguro</content>
     <link rel='edit' type='application/atom+xml'
@@ -8889,7 +8889,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:03:00.000+02:00</published>
     <updated>2008-01-02T04:00:22.255+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Microserfs</title>
     <content type='html'>
       <p>Microserfs, Douglas Copland</p>
@@ -8914,7 +8914,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T17:02:00.000+02:00</published>
     <updated>2007-12-09T11:01:33.620+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Power of One</title>
     <content type='html'>
       <p>The Power of One, Bryce Courtenay</p>
@@ -8939,7 +8939,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T16:49:00.000+02:00</published>
     <updated>2004-12-22T21:00:09.440+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Books of Blood 5</title>
     <content type='html'>Books of Blood 5, Clive Barker</content>
     <link rel='edit' type='application/atom+xml'
@@ -8961,7 +8961,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T16:48:00.000+02:00</published>
     <updated>2004-12-22T20:59:42.953+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Books of Blood 4</title>
     <content type='html'>Books of Blood 4, Clive Barker</content>
     <link rel='edit' type='application/atom+xml'
@@ -8983,7 +8983,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T16:47:00.000+02:00</published>
     <updated>2004-10-01T16:48:20.926+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Withered Arm</title>
     <content type='html'>The Withered Arm, Thomas Hardy
       (this is a short story. it's good)</content>
@@ -9006,7 +9006,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T16:46:00.000+02:00</published>
     <updated>2004-10-01T16:48:48.616+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Turn of the Screw</title>
     <content type='html'>The Turn of the Screw, Henry James</content>
     <link rel='edit' type='application/atom+xml'
@@ -9028,7 +9028,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T16:45:00.000+02:00</published>
     <updated>2004-10-01T16:49:42.170+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Zen and the Art of Motorcycle Maintenance</title>
     <content type='html'>Zen and the Art of Motorcycle Maintenance, Robert M. Pirsig</content>
     <link rel='edit' type='application/atom+xml'
@@ -9051,7 +9051,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T16:44:00.000+02:00</published>
     <updated>2017-08-19T14:20:50.327+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Imajica</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -9081,7 +9081,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-10-01T16:42:00.000+02:00</published>
     <updated>2020-08-21T13:47:10.317+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Lord Jim</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -9110,7 +9110,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-20T16:40:00.000+02:00</published>
     <updated>2004-10-01T16:51:36.740+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The French Lieutenant's Woman</title>
     <content type='html'>The French Lieutenant's Woman, John Fowles</content>
     <link rel='edit' type='application/atom+xml'
@@ -9133,7 +9133,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-19T16:51:00.000+02:00</published>
     <updated>2005-02-09T17:04:15.986+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Ulysses</title>
     <content type='html'>Ulysses, James Joyce
       - I read this for the first time in high school, and the essay I wrote about it was titled
@@ -9166,7 +9166,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-18T19:00:00.000+02:00</published>
     <updated>2008-09-27T20:04:37.784+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Great Train Robbery</title>
     <content type='html'>
       <p>The Great Train Robbery, Michael Crichton</p>
@@ -9191,7 +9191,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-18T18:50:00.000+02:00</published>
     <updated>2008-09-27T20:05:55.069+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Jurassic Park</title>
     <content type='html'>
       <p>Jurassic Park, Michael Chrichton</p>
@@ -9215,7 +9215,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-18T16:53:00.000+02:00</published>
     <updated>2004-10-01T16:53:24.100+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Portrait of the Artist as a Young Man</title>
     <content type='html'>A Portrait of the Artist as a Young Man, James Joyce</content>
     <link rel='edit' type='application/atom+xml'
@@ -9238,7 +9238,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T23:16:00.000+02:00</published>
     <updated>2004-10-01T17:16:50.356+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Pillars of the Earth</title>
     <content type='html'>The Pillars of the Earth, Ken Follet</content>
     <link rel='edit' type='application/atom+xml'
@@ -9261,7 +9261,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T23:00:00.000+02:00</published>
     <updated>2005-05-12T10:43:00.286+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Smilla's Sense of Snow</title>
     <content type='html'>Smilla's Sense of Snow, Peter H&amp;oslash;eg</content>
     <link rel='edit' type='application/atom+xml'
@@ -9284,7 +9284,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:35:00.000+02:00</published>
     <updated>2006-05-04T17:04:31.166+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Legion</title>
     <content type='html'>
       <p>Legion, William Peter Blaty</p>
@@ -9308,7 +9308,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:30:00.000+02:00</published>
     <updated>2006-05-04T17:03:36.110+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Exorcist</title>
     <content type='html'>
       <p>The Exorcist, William Peter Blaty</p>
@@ -9332,7 +9332,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:20:00.000+02:00</published>
     <updated>2006-01-07T19:40:10.640+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Brave New World</title>
     <content type='html'>
       <p>Brave New World, Aldous Huxley</p>
@@ -9359,7 +9359,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:18:00.000+02:00</published>
     <updated>2005-05-12T11:28:13.896+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Hocus Pocus</title>
     <content type='html'>
       <p>Hocus Pocus, Kurt Vonnegut</p>
@@ -9389,7 +9389,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:17:00.000+02:00</published>
     <updated>2005-05-12T11:24:24.236+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Moreta: Dragonlady of Pern</title>
     <content type='html'>
       <p>Moreta: Dragonlady of Pern, Anne McCaffrey</p>
@@ -9416,7 +9416,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:16:00.000+02:00</published>
     <updated>2005-05-12T10:50:48.243+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Diviners</title>
     <content type='html'>
       <p>The Diviners, Margaret Laurence</p>
@@ -9443,7 +9443,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:15:00.000+02:00</published>
     <updated>2005-05-12T10:47:50.333+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Agony and the Ecstasy</title>
     <content type='html'>
       <p>The Agony and the Ecstasy, Irving Stone</p>
@@ -9470,7 +9470,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:13:00.000+02:00</published>
     <updated>2006-07-09T12:12:35.426+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Fifth Business</title>
     <content type='html'>
       <p>Fifth Business, Robertson Davies</p>
@@ -9495,7 +9495,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:12:00.000+02:00</published>
     <updated>2006-05-24T08:40:56.246+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Separate Peace</title>
     <content type='html'>A Separate Peace, John Knowles</content>
     <link rel='edit' type='application/atom+xml'
@@ -9517,7 +9517,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:10:00.000+02:00</published>
     <updated>2006-07-09T12:18:07.536+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Friday</title>
     <content type='html'>
       <p>Friday, Robert A. Heinlein</p>
@@ -9541,7 +9541,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:09:00.000+02:00</published>
     <updated>2006-05-24T08:40:05.946+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Ender's Game</title>
     <content type='html'>
       <p>Ender's Game, Orson Scott Card</p>
@@ -9567,7 +9567,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T22:06:00.000+02:00</published>
     <updated>2005-05-12T11:34:10.570+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Mona Lisa Overdrive</title>
     <content type='html'>
       <p>Mona Lisa Overdrive, William Gibson</p>
@@ -9594,7 +9594,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T17:07:00.000+02:00</published>
     <updated>2005-05-12T11:40:02.576+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Difference Engine</title>
     <content type='html'>
       <p>The Difference Engine, William Gibson and Bruce Sterling</p>
@@ -9621,7 +9621,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T17:05:00.000+02:00</published>
     <updated>2005-05-12T11:32:47.866+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Count Zero</title>
     <content type='html'>
       <p>Count Zero, William Gibson</p>
@@ -9646,7 +9646,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T17:00:00.000+02:00</published>
     <updated>2005-12-03T18:22:31.010+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Neuromancer</title>
     <content type='html'>
       <p>Neuromance, Gibson</p>
@@ -9672,7 +9672,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T16:54:00.000+02:00</published>
     <updated>2004-10-01T16:54:36.803+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>White Fang</title>
     <content type='html'>White Fang, Jack London</content>
     <link rel='edit' type='application/atom+xml'
@@ -9694,7 +9694,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T16:53:00.000+02:00</published>
     <updated>2004-10-01T16:54:04.113+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Call of the Wild</title>
     <content type='html'>The Call of the Wild, Jack London</content>
     <link rel='edit' type='application/atom+xml'
@@ -9716,7 +9716,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T16:50:00.000+02:00</published>
     <updated>2008-08-07T08:09:36.555+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Flatland</title>
     <content type='html'>
       <p>Flatland, Edwin A. Abbott</p>
@@ -9740,7 +9740,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-17T15:59:00.000+02:00</published>
     <updated>2012-08-28T16:01:26.902+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Handmaid's Tale</title>
     <content type='html'>
       <p>The Handmaid's Tale, Margaret Atwood</p>
@@ -9766,7 +9766,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-16T17:00:00.000+02:00</published>
     <updated>2005-05-12T11:31:21.233+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Dune</title>
     <content type='html'>
       <p>Dune, Frank Herbert</p>
@@ -9791,7 +9791,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-16T16:55:00.000+02:00</published>
     <updated>2004-10-01T16:55:36.153+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>War of the Worlds</title>
     <content type='html'>War of the Worlds, H.G. Wells</content>
     <link rel='edit' type='application/atom+xml'
@@ -9813,7 +9813,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-15T17:30:00.000+02:00</published>
     <updated>2014-07-02T22:05:53.494+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Crisis on Conshelf Ten, Monica Hughes</title>
     <content type='html'>
       <p>Crisis on Conshelf Ten, Monica Hughes</p>
@@ -9838,7 +9838,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-15T16:56:00.000+02:00</published>
     <updated>2004-10-01T16:56:42.423+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Memoirs Found in a Bathtub</title>
     <content type='html'>Memoirs Found in a Bathtub, Stanislaw Lem</content>
     <link rel='edit' type='application/atom+xml'
@@ -9861,7 +9861,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-15T14:59:00.000+02:00</published>
     <updated>2004-10-01T16:59:48.946+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Heliconia Summer</title>
     <content type='html'>Heliconia Summer, Brian Aldiss</content>
     <link rel='edit' type='application/atom+xml'
@@ -9883,7 +9883,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-15T13:58:00.000+02:00</published>
     <updated>2004-10-01T16:59:10.056+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Heliconia Spring</title>
     <content type='html'>Heliconia Spring, Brian Aldiss</content>
     <link rel='edit' type='application/atom+xml'
@@ -9905,7 +9905,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-15T13:57:00.000+02:00</published>
     <updated>2004-10-01T16:58:11.550+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Heliconia Winter</title>
     <content type='html'>Heliconia Winter, Brian Aldiss</content>
     <link rel='edit' type='application/atom+xml'
@@ -9927,7 +9927,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-15T01:30:00.000+02:00</published>
     <updated>2005-02-09T17:07:10.790+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Catch-22</title>
     <content type='html'>Catch-22, Joseph Heller
       - I read that this book has been criticised for looking like "it had been shouted onto paper".
@@ -9951,7 +9951,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-14T16:57:00.000+02:00</published>
     <updated>2004-10-01T16:57:17.686+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>It</title>
     <content type='html'>It, Stephen King</content>
     <link rel='edit' type='application/atom+xml'
@@ -9973,7 +9973,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-14T16:53:00.000+02:00</published>
     <updated>2004-12-22T20:53:30.473+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Shining</title>
     <content type='html'>The Shining, Stephen King</content>
     <link rel='edit' type='application/atom+xml'
@@ -9995,7 +9995,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-14T16:50:00.000+02:00</published>
     <updated>2004-12-22T20:52:25.573+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Tommyknockers</title>
     <content type='html'>The Tommyknockers, Stephen King</content>
     <link rel='edit' type='application/atom+xml'
@@ -10017,7 +10017,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-13T22:41:00.000+02:00</published>
     <updated>2008-08-07T08:04:28.329+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Mark of Conte</title>
     <content type='html'>
       <p>The Mark of Conte, Sonia Levitin</p>
@@ -10041,7 +10041,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-13T20:54:00.001+02:00</published>
     <updated>2004-12-22T20:55:05.346+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Fall of Hyperion</title>
     <content type='html'>The Fall of Hyperion, Dan Simmons</content>
     <link rel='edit' type='application/atom+xml'
@@ -10063,7 +10063,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-13T20:54:00.000+02:00</published>
     <updated>2004-12-22T20:54:31.236+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Hyperion</title>
     <content type='html'>Hyperion, Dan Simmons</content>
     <link rel='edit' type='application/atom+xml'
@@ -10085,7 +10085,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-13T18:05:00.000+02:00</published>
     <updated>2004-12-22T20:58:10.753+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Black Unicorn</title>
     <content type='html'>The Black Unicorn, Terry Brooks</content>
     <link rel='edit' type='application/atom+xml'
@@ -10107,7 +10107,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-13T18:00:00.000+02:00</published>
     <updated>2004-12-22T20:57:40.870+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Magic Kingdom for Sale--Sold!</title>
     <content type='html'>Magic Kingdom for Sale--Sold!, Terry Brooks</content>
     <link rel='edit' type='application/atom+xml'
@@ -10130,7 +10130,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-13T17:03:00.000+02:00</published>
     <updated>2004-12-22T20:56:46.183+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Wishsong of Shannara</title>
     <content type='html'>The Wishsong of Shannara, Terry Brooks</content>
     <link rel='edit' type='application/atom+xml'
@@ -10153,7 +10153,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-13T17:01:00.000+02:00</published>
     <updated>2004-12-22T20:57:01.266+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Elfstones of Shannara</title>
     <content type='html'>The Elfstones of Shannara, Terry Brooks</content>
     <link rel='edit' type='application/atom+xml'
@@ -10176,7 +10176,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-13T17:00:00.000+02:00</published>
     <updated>2004-10-01T17:00:53.640+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Sword of Shannara</title>
     <content type='html'>The Sword of Shannara, Terry Brooks</content>
     <link rel='edit' type='application/atom+xml'
@@ -10199,7 +10199,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-13T12:17:00.003+02:00</published>
     <updated>2010-09-13T12:17:53.575+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Secret Diary of Adrian Mole</title>
     <content type='html'>
       <p>The Secret Diary of Adrian Mole, Sue Townsend</p>
@@ -10225,7 +10225,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:34:00.000+02:00</published>
     <updated>2004-12-22T21:10:18.076+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Question Quest</title>
     <content type='html'>Question Quest, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10247,7 +10247,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:33:00.000+02:00</published>
     <updated>2004-12-22T21:09:26.403+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Isle of View</title>
     <content type='html'>Isle of View, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10269,7 +10269,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:32:00.000+02:00</published>
     <updated>2004-12-22T21:08:52.766+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Man from Mundania</title>
     <content type='html'>Man from Mundania, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10291,7 +10291,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:31:00.000+02:00</published>
     <updated>2004-12-22T21:08:27.233+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Heaven Cent</title>
     <content type='html'>Heaven Cent, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10313,7 +10313,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:30:00.000+02:00</published>
     <updated>2004-12-22T21:07:49.066+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Vale of the Vole</title>
     <content type='html'>Vale of the Vole, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10335,7 +10335,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:10:00.000+02:00</published>
     <updated>2004-12-22T21:04:45.806+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Golem in the Gears</title>
     <content type='html'>Golem in the Gears, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10357,7 +10357,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:09:00.000+02:00</published>
     <updated>2004-12-22T21:04:20.946+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Crewel Lye: A Caustic Yarn</title>
     <content type='html'>Crewel Lye: A Caustic Yarn, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10380,7 +10380,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:08:00.000+02:00</published>
     <updated>2004-12-22T21:03:55.563+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Dragon on a Pedestal</title>
     <content type='html'>Dragon on a Pedestal, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10403,7 +10403,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:07:00.000+02:00</published>
     <updated>2004-12-22T21:03:33.970+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Night Mare</title>
     <content type='html'>Night Mare, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10425,7 +10425,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:06:00.000+02:00</published>
     <updated>2004-12-22T21:03:13.230+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Ogre, Ogre</title>
     <content type='html'>Ogre, Ogre, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10447,7 +10447,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:05:00.000+02:00</published>
     <updated>2004-12-22T21:02:54.120+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Centaur Aisle</title>
     <content type='html'>Centaur Aisle, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10469,7 +10469,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:04:00.000+02:00</published>
     <updated>2004-12-22T21:02:32.746+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Castle Roogna</title>
     <content type='html'>Castle Roogna, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10491,7 +10491,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:03:00.000+02:00</published>
     <updated>2004-12-22T21:01:53.673+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Source of Magic</title>
     <content type='html'>The Source of Magic, Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10513,7 +10513,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T17:01:00.000+02:00</published>
     <updated>2004-10-01T17:02:28.583+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>A Spell for Chameleon</title>
     <content type='html'>A Spell for Chameleon (part of Xanth Trilogy), Piers Anthony</content>
     <link rel='edit' type='application/atom+xml'
@@ -10536,7 +10536,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-12T16:00:00.002+02:00</published>
     <updated>2008-08-07T08:06:31.368+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Dracula</title>
     <content type='html'>
       <p>Dracula, Bram Stoker</p>
@@ -10560,7 +10560,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-11T17:30:00.000+02:00</published>
     <updated>2004-12-22T21:44:14.696+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Diamond Throne</title>
     <content type='html'>The Diamond Throne, David Eddings</content>
     <link rel='edit' type='application/atom+xml'
@@ -10582,7 +10582,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-11T17:08:00.000+02:00</published>
     <updated>2004-12-22T21:42:30.730+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Demon Lord of Karanda</title>
     <content type='html'>Demon Lord of Karanda, David Eddings</content>
     <link rel='edit' type='application/atom+xml'
@@ -10605,7 +10605,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-11T17:07:00.000+02:00</published>
     <updated>2004-12-22T21:42:02.076+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>King of the Murgos</title>
     <content type='html'>King of the Murgos, David Eddings</content>
     <link rel='edit' type='application/atom+xml'
@@ -10627,7 +10627,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-11T17:06:00.002+02:00</published>
     <updated>2004-12-22T21:41:36.853+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Guardians of the West</title>
     <content type='html'>Guardians of the West, David Eddings</content>
     <link rel='edit' type='application/atom+xml'
@@ -10650,7 +10650,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-11T17:06:00.001+02:00</published>
     <updated>2004-12-22T21:39:17.316+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Enchanters' End Game</title>
     <content type='html'>Enchanters' End Game, David Eddings</content>
     <link rel='edit' type='application/atom+xml'
@@ -10673,7 +10673,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-11T17:06:00.000+02:00</published>
     <updated>2004-12-22T21:38:04.280+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Magician's Gambit</title>
     <content type='html'>Magician's Gambit, David Eddings</content>
     <link rel='edit' type='application/atom+xml'
@@ -10696,7 +10696,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-11T17:05:00.001+02:00</published>
     <updated>2004-12-22T21:38:34.296+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Castle of Wizardry</title>
     <content type='html'>Castle of Wizardry, David Eddings</content>
     <link rel='edit' type='application/atom+xml'
@@ -10718,7 +10718,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-11T17:05:00.000+02:00</published>
     <updated>2004-12-22T21:37:37.596+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Queen of Sorcery</title>
     <content type='html'>Queen of Sorcery, David Eddings</content>
     <link rel='edit' type='application/atom+xml'
@@ -10740,7 +10740,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-11T17:04:00.000+02:00</published>
     <updated>2004-10-01T17:04:41.540+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Pawn of Prophecy</title>
     <content type='html'>Pawn of Prophecy, David Eddings
       (part of The Belgariad trilogy)</content>
@@ -10763,7 +10763,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-08-05T21:10:00.000+02:00</published>
     <updated>2004-12-22T21:11:27.120+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>I, Robot</title>
     <content type='html'>I, Robot, Isaac Asimov</content>
     <link rel='edit' type='application/atom+xml'
@@ -10785,7 +10785,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-06-01T12:35:00.000+02:00</published>
     <updated>2006-05-04T17:00:10.426+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Long, Dark Teatime of the Soul</title>
     <content type='html'>
       <p>The Long, Dark Teatime of the Soul, Douglas Adams</p>
@@ -10810,7 +10810,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-06-01T12:30:00.000+02:00</published>
     <updated>2006-05-04T16:59:11.780+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Dirk Gently's Holistic Detective Agency</title>
     <content type='html'>
       <p>Dirk Gently's Holistic Detective Agency, Douglas Adams</p>
@@ -10840,7 +10840,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-04-10T19:28:00.000+02:00</published>
     <updated>2006-01-07T19:44:05.273+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Lord of the Rings</title>
     <content type='html'>
       <p>The Lord of the Rings, J. R. R. Tolkien</p>
@@ -10875,7 +10875,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-04-09T19:26:00.000+02:00</published>
     <updated>2006-01-07T19:28:20.986+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Hobbit</title>
     <content type='html'>
       <p>The Hobbit, J. R. R. Tolkien</p>
@@ -10901,7 +10901,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-04-08T19:21:00.000+02:00</published>
     <updated>2006-01-07T19:25:45.713+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Johnny Tremain</title>
     <content type='html'>
       <p>Johnny Tremain, Esther Forbes</p>
@@ -10927,7 +10927,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T23:36:00.000+01:00</published>
     <updated>2006-05-04T16:51:03.223+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>So Long, and Thanks for All the Fish</title>
     <content type='html'>
       <p>So Long, and Thanks for All the Fish, Douglas Adams</p>
@@ -10955,7 +10955,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T23:32:00.000+01:00</published>
     <updated>2006-05-04T16:47:37.996+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Life, the Universe and Everything</title>
     <content type='html'>
       <p>Life, the Universe and Everything, Douglas Adams</p>
@@ -10980,7 +10980,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T23:30:00.000+01:00</published>
     <updated>2006-05-04T16:46:18.173+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Restaurant at the End of the Universe</title>
     <content type='html'>
       <p>The Restaurant at the End of the Universe, Douglas Adams</p>
@@ -11005,7 +11005,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T23:25:00.000+01:00</published>
     <updated>2006-05-04T16:45:21.213+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Hitchiker's Guide to the Galaxy</title>
     <content type='html'>
       <p>The Hitchiker's Guide to the Galaxy, Douglas Adams</p>
@@ -11031,7 +11031,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:57:00.000+01:00</published>
     <updated>2005-07-08T22:58:31.146+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Memoirs of Sherlock Holmes</title>
     <content type='html'>
       <p>The Memoirs of Sherlock Holmes, Arthur Conan Doyle</p>
@@ -11056,7 +11056,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:56:00.000+01:00</published>
     <updated>2005-07-08T22:57:10.790+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Adventures of Sherlock Holmes</title>
     <content type='html'>
       <p>The Adventures of Sherlock Holmes, Arthur Conan Doyle</p>
@@ -11081,7 +11081,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:45:00.001+01:00</published>
     <updated>2010-09-13T12:24:02.623+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Time Machine 2: Search for Dinosaurs</title>
     <content type='html'>
       <p>Time Machine 2: Search for Dinosaurs, David Bischoff</p>
@@ -11107,7 +11107,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:42:00.000+01:00</published>
     <updated>2010-09-13T12:33:03.252+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>(Choose Your Own Adventure)</title>
     <content type='html'>
       <p>Incomplete entry: I do not remember which ones I read.</p>
@@ -11132,7 +11132,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:34:00.001+01:00</published>
     <updated>2005-07-08T22:36:07.633+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Secret Of Phantom Lake</title>
     <content type='html'>
       <p>Secret Of Phantom Lake, William Arden</p>
@@ -11157,7 +11157,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:34:00.000+01:00</published>
     <updated>2005-07-08T22:34:52.613+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Secret Of Skeleton Island</title>
     <content type='html'>
       <p>The Secret Of Skeleton Island, Robert Arthur</p>
@@ -11182,7 +11182,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:33:00.000+01:00</published>
     <updated>2005-07-08T22:34:07.086+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Secret Of Shark Reef</title>
     <content type='html'>
       <p>The Secret Of Shark Reef, William Arden</p>
@@ -11207,7 +11207,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:31:00.000+01:00</published>
     <updated>2005-07-08T22:33:06.726+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Mystery Of The Purple Pirate</title>
     <content type='html'>
       <p>The Mystery Of The Purple Pirate, William Arden</p>
@@ -11232,7 +11232,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:29:00.001+01:00</published>
     <updated>2005-07-08T22:30:51.923+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Secret Of Terror Castle</title>
     <content type='html'>
       <p>The Secret Of Terror Castle, Robert Arthur</p>
@@ -11257,7 +11257,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:29:00.000+01:00</published>
     <updated>2005-07-08T22:29:50.453+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Mystery Of The Talking Skull</title>
     <content type='html'>
       <p>The Mystery Of The Talking Skull, Robert Arthur</p>
@@ -11282,7 +11282,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:20:00.000+01:00</published>
     <updated>2005-07-08T22:26:53.186+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Mystery Of The Green Ghost</title>
     <content type='html'>
       <p>The Mystery Of The Green Ghost, Robert Arthur</p>
@@ -11307,7 +11307,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:17:00.000+01:00</published>
     <updated>2005-07-08T22:18:40.450+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Mystery Of The Vanishing Treasure</title>
     <content type='html'>
       <p>The Mystery Of The Vanishing Treasure, Robert Arthur</p>
@@ -11332,7 +11332,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T22:15:00.000+01:00</published>
     <updated>2005-07-08T22:19:47.340+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Mystery Of The Whispering Mummy</title>
     <content type='html'>
       <p>The Mystery Of The Whispering Mummy, Robert Arthur</p>
@@ -11357,7 +11357,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T21:45:00.000+01:00</published>
     <updated>2015-05-16T11:07:07.760+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Stuttering Parrot</title>
     <content type='html'>
       <a
@@ -11396,7 +11396,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-03-08T00:00:00.000+01:00</published>
     <updated>2016-11-28T10:46:58.126+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Curse of the Blue Figurine</title>
     <content type='html'>
       <div dir="ltr" style="text-align: left;" trbidi="on">
@@ -11427,7 +11427,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2004-01-01T19:40:00.000+01:00</published>
     <updated>2006-01-07T19:41:32.153+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Winnie the Pooh</title>
     <content type='html'>
       <p>Winnie the Pooh, A. A. Milne</p>
@@ -11452,7 +11452,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2020-09-28T11:36:53.544+02:00</published>
     <updated>2020-09-28T11:36:53.544+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#comment' />
+      term='comment' />
     <title type='text'>Hi there to everyone, the contents present at this...</title>
     <content type='html'>Hi there to everyone, the contents present at this web page are actually
       amazing for people knowledge, well, you can also visit <a
@@ -11487,7 +11487,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2021-11-06T19:44:01.580+01:00</published>
     <updated>2021-11-06T19:44:01.580+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#comment' />
+      term='comment' />
     <title type='text'>🎃🎃</title>
     <content type='html'>🎃🎃</content>
     <link rel='edit' type='application/atom+xml'

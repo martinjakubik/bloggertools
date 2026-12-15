@@ -24,7 +24,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-11-04T20:07:00.001+01:00</published>
     <updated>2021-03-23T17:08:33.859+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Making Pickles</title>
     <content type='html'>&lt;div class="separator" style="clear: both; text-align: center;"&gt;&lt;a
       href="https://4.bp.blogspot.com/-2tgq30NCbz8/W99C9TL0G1I/AAAAAAAA_0o/rbCOzKxGRqQukmddbxwXXGw1wI_dv-VYwCLcBGAs/s1600/making-pickles.png"
@@ -92,7 +92,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-05-20T22:41:00.000+02:00</published>
     <updated>2018-05-22T07:50:38.777+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>On rap lyrics</title>
     <content type='html'>&lt;div class="separator" style="clear: both; text-align: center;"&gt;&lt;a
       href="https://1.bp.blogspot.com/-N60aga__iOI/WwHbgHi1PDI/AAAAAAAA4eg/Hr9PR-yDdhElwixGzQ8SbiOUFaRFGW5ngCLcBGAs/s1600/on-rap-lyrics.png"
@@ -312,7 +312,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-03-02T17:22:00.004+01:00</published>
     <updated>2020-09-03T07:06:41.273+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Visual brain overlay</title>
     <content type='html'>&lt;div class="separator" style="clear: both; text-align: center;"&gt;&lt;a
       href="https://1.bp.blogspot.com/-4NmhO7TOtUk/Wpl6Hi_wXaI/AAAAAAAA1uk/lut3hoY_kZwrnUMG789HP5aAKwuVIH9rACLcBGAs/s1600/visual-brain-overly.png"
@@ -735,7 +735,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-02-02T18:30:00.002+01:00</published>
     <updated>2022-11-29T07:25:55.890+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Cheap AI</title>
     <content type='html'>&lt;div dir="ltr" style="line-height: 1.38; margin-bottom: 10pt;
       margin-top: 0pt; text-align: justify;"&gt;
@@ -985,7 +985,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2018-02-02T17:36:00.001+01:00</published>
     <updated>2018-02-02T17:48:25.593+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Blank</title>
     <content type='html'>&lt;div dir="ltr" style="text-align: left;" trbidi="on"&gt;This post
       intentionally left blank.&lt;br /&gt;
@@ -1016,7 +1016,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2012-01-25T11:22:00.000+01:00</published>
     <updated>2012-01-25T11:22:15.462+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>j'ecris un document en anglais. ou bien c'est f-- qui l'crit, ou r---, ou
       f-------. ensuite, on envoie ce document a la trad. bien sur, on écrit en dita. et ce dita là,
@@ -1078,7 +1078,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2010-08-18T11:44:00.005+02:00</published>
     <updated>2010-08-18T11:46:36.668+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;was trying to remember name of that famous guy, in this
       order:&lt;/p&gt;
@@ -1126,7 +1126,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2010-03-03T10:18:00.002+01:00</published>
     <updated>2010-03-03T10:18:41.627+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;div class="separator" style="clear: both; text-align: center;"&gt;
       &lt;a
@@ -1165,7 +1165,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-12-16T07:00:00.000+01:00</published>
     <updated>2009-12-16T07:00:19.157+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>Eglantine &amp; Eglington</content>
     <link rel='replies' type='application/atom+xml'
@@ -1194,7 +1194,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-10-15T15:39:00.005+02:00</published>
     <updated>2009-10-15T15:43:42.652+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>La baisse du TVA est en constante augmentation</title>
     <content type='html'>&lt;div class="song"&gt;
       &lt;div&gt;
@@ -1235,7 +1235,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-09-18T11:01:00.000+02:00</published>
     <updated>2009-09-18T11:01:46.531+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Official Google Blog: Teaching computers to read: Google acquires reCAPTCHA</title>
     <content type='html'>&lt;p&gt;&lt;a
       href="http://googleblog.blogspot.com/2009/09/teaching-computers-to-read-google.html"&gt;Official
@@ -1274,7 +1274,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-09-11T09:47:00.001+02:00</published>
     <updated>2009-09-14T17:43:48.352+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>How to read on the web</title>
     <content type='html'>Here's a tip for reading on the web: pick a sentence and read it. I've
       found that reading one sentence from start to finish, rather than bouncing from keyword to
@@ -1307,7 +1307,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-08-06T11:35:00.001+02:00</published>
     <updated>2009-08-06T11:35:28.765+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;h1&gt;The blank's early&lt;/h1&gt;</content>
     <link rel='replies' type='application/atom+xml'
@@ -1336,7 +1336,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2009-06-24T10:52:00.002+02:00</published>
     <updated>2009-06-24T10:52:59.618+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>What becomes of the dead's gmail accounts</title>
     <content type='html'>&lt;p&gt;Following any legally dictated purge period, the account passes in
       encrypted form to the deceased's estate, or, in case of absence of descendants, to the federal
@@ -1372,7 +1372,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-08-07T08:43:00.001+02:00</published>
     <updated>2008-08-07T08:43:33.751+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Speaking Freely</title>
     <content type='html'>"What happened with the Great Savras(?) and for All That Are Rising was
       that I also thoroughly enjoy those books and they were then shown to be too simplistic to me
@@ -1407,7 +1407,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-08-07T08:42:00.001+02:00</published>
     <updated>2008-08-07T08:42:40.811+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Speaking Freely</title>
     <content type='html'>"I'm going to resist that temptation because I believe that my response to
       art is that I find art is somebody that does something and that's all it is. And the
@@ -1441,7 +1441,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-08-07T08:39:00.001+02:00</published>
     <updated>2008-08-07T08:39:02.307+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Speaking Freely</title>
     <content type='html'>"I've been reading Emma and my response to it is that it is a wonderful
       book with a very simple structure which is ornamented in a sattle fashion and I'm thoroughly
@@ -1474,7 +1474,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-08-04T18:14:00.000+02:00</published>
     <updated>2008-08-04T18:15:52.883+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Jigglebums!</title>
     <content type='html'>&lt;p&gt;Damn I don't need to go to clubs anymore. I just play Deezer at
       the office. I pump it on my speakers and start dancing!&lt;/p&gt;
@@ -1550,7 +1550,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-07-16T10:10:00.001+02:00</published>
     <updated>2008-07-16T10:10:28.935+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Speaking Freely</title>
     <content type='html'>"Can sound like a crop. You can pick you can cock you can sound like a hand
       on a door. Knock knock" &lt;br /&gt;&lt;p&gt;&lt;font face="helvetica"
@@ -1582,7 +1582,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-07-16T10:09:00.001+02:00</published>
     <updated>2008-07-16T10:09:51.555+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Speaking Freely</title>
     <content type='html'>"It can sound like a ___. It can take, he can talk, he can sound like the
       hand on a door, knock knock." &lt;br /&gt;&lt;p&gt;&lt;font face="helvetica"
@@ -1614,7 +1614,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-07-16T09:54:00.001+02:00</published>
     <updated>2008-07-16T09:54:22.017+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Gog</title>
     <content type='html'>&lt;div style="font-family:times new roman, new york, times,
       serif;font-size:12pt"&gt;&lt;div&gt;Undu. Late, for work, got fired.&lt;br&gt;"You're fired,
@@ -1646,7 +1646,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-05-19T15:56:00.007+02:00</published>
     <updated>2008-05-19T16:26:58.617+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Alone</title>
     <content type='html'>&lt;p&gt;I can't believe I may one day die without the ability to transmit
       to all humanity the utility of this:&lt;/p&gt;
@@ -1682,7 +1682,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-05-15T09:35:00.002+02:00</published>
     <updated>2008-05-26T17:25:28.144+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Random poemia</title>
     <content type='html'>&lt;p&gt;Here are phrases which could fit in poems.&lt;/p&gt;
       &lt;p&gt;From the Greek word &lt;q&gt;atomos&lt;/q&gt;.&lt;/p&gt;
@@ -1714,7 +1714,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-03-01T15:11:00.002+01:00</published>
     <updated>2008-03-01T15:14:27.763+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Thing I can never find on the internet</title>
     <content type='html'>&lt;p&gt;the date of Grandmother Day&lt;/p&gt;
       &lt;p&gt;More precisely, I can't find the fête des grandmères in France, when I search on the
@@ -1749,7 +1749,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-01-14T15:34:00.000+01:00</published>
     <updated>2008-01-14T15:38:18.053+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Lyrics to miscomprehend</title>
     <content type='html'>&lt;p&gt;Here is a line it would be good to mumble on a record, as it rolls
       nicely off the tongue, but its interpretation could vary widely among bewildered
@@ -1785,7 +1785,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2008-01-11T13:41:00.001+01:00</published>
     <updated>2008-06-09T15:53:37.337+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Features of Opera that cannot be implemented in Firefox plugins</title>
     <content type='html'>&lt;p&gt;Many people fight about browsers. When Opera lovers list features
       that Firefox doesn't have, Firefox defenders usually say that the features can be implemented
@@ -1845,7 +1845,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-12-10T10:51:00.001+01:00</published>
     <updated>2007-12-10T10:51:49.392+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;I'm recently hearing the term &lt;cite&gt;pushback&lt;/cite&gt;
       often. This is a new word. The previous one was &lt;cite&gt;resistance&lt;/cite&gt;.&lt;/p&gt;
@@ -1877,7 +1877,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-12-10T08:21:00.000+01:00</published>
     <updated>2008-01-11T18:07:21.916+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The Earth be damned</title>
     <content type='html'>&lt;p&gt;Environmentalists could possibly become the new
       industrialists.&lt;/p&gt;
@@ -1918,7 +1918,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-12-10T07:58:00.000+01:00</published>
     <updated>2007-12-10T08:02:26.429+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;This is a march (bum pum pum)&lt;/p&gt;
       &lt;p&gt;bum pum pum pum&lt;/p&gt;
@@ -1956,7 +1956,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-09-27T07:45:00.000+02:00</published>
     <updated>2007-09-27T07:46:06.839+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;Step left around together with the right.&lt;/p&gt;</content>
     <link rel='replies' type='application/atom+xml'
@@ -1985,7 +1985,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-09-26T09:05:00.000+02:00</published>
     <updated>2007-09-26T09:06:26.460+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;Between the stretched-tight sheets, there's a squashed bug or
       smeared shit.&lt;/p&gt;</content>
@@ -2015,7 +2015,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-07-01T15:59:00.000+02:00</published>
     <updated>2007-07-01T16:00:41.226+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Flawed software</title>
     <content type='html'>&lt;p&gt;If somebody wrote a bad, but useful, piece of software, and that
       software got really popular, then an industry would spring up to compensate for the flaws in
@@ -2057,7 +2057,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-06-19T09:42:00.001+02:00</published>
     <updated>2007-06-19T09:42:53.271+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The contour</title>
     <content type='html'>&lt;p&gt;I follow the contour of your face my darling, with my mouse
       pointer.&lt;/p&gt;</content>
@@ -2087,7 +2087,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-06-08T08:04:00.000+02:00</published>
     <updated>2008-01-11T17:58:51.449+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Refactoring Fridays</title>
     <content type='html'>&lt;p&gt;Here at Supertitle Electronic Language Logic
       (NYSE:SLX,NASDAQ:SELL), partners are always impressed at how ready our developers are to
@@ -2138,7 +2138,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-05-04T11:46:00.001+02:00</published>
     <updated>2007-05-04T11:46:57.086+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;img
       src="http://www.supertitle.org/images/typography-layout-problem-width-of-cross-reference-number-jumps-page.png"
@@ -2169,7 +2169,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-03-12T15:26:00.000+01:00</published>
     <updated>2007-03-13T11:36:10.612+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Major security flaw in Windows</title>
     <content type='html'>&lt;p&gt;I just found a major security flaw in Windows.&lt;/p&gt;
       &lt;p&gt;If you type your password somewhere, even though it is shown as a row of dots, when
@@ -2262,7 +2262,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-02-27T09:21:00.000+01:00</published>
     <updated>2007-03-16T08:29:04.287+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Attempt at 90's nostalgia</title>
     <content type='html'>&lt;ul&gt;
       &lt;li&gt;
@@ -2310,7 +2310,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-02-01T13:02:00.000+01:00</published>
     <updated>2007-02-01T13:03:05.797+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;I just thought of a game.&lt;/p&gt;
 
@@ -2351,7 +2351,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2007-01-05T23:15:00.000+01:00</published>
     <updated>2007-01-05T23:17:08.106+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Video that makes my world turn upside-down</title>
     <content type='html'>&lt;p&gt;This &lt;a
       href="http://www.youtube.com/watch?v=UXefSGM6Bn4"&gt;video&lt;/a&gt; makes my world turn
@@ -2383,7 +2383,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-12-21T12:24:00.000+01:00</published>
     <updated>2006-12-21T12:28:28.665+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Consultation compte bancaire en ligne gratuite</title>
     <content type='html'>&lt;p&gt;Ca n'existe pas en France, en fait.&lt;/p&gt;
       &lt;p&gt;Quoi que, apparement, &lt;a
@@ -2416,7 +2416,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-10-31T16:54:00.000+01:00</published>
     <updated>2006-11-02T09:42:13.750+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Here's a song for kids!</title>
     <content type='html'>&lt;div class="song"&gt;
       &lt;div&gt;
@@ -2573,7 +2573,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-08-30T15:06:00.000+02:00</published>
     <updated>2006-08-30T15:06:36.286+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;img src="http://www.supertitle.org/images/chandrasekhar.png" /&gt;</content>
     <link rel='replies' type='application/atom+xml'
@@ -2602,7 +2602,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-08-21T13:51:00.000+02:00</published>
     <updated>2006-09-08T11:05:52.846+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>I like to dance.&lt;BR/&gt;She likes to dance.&lt;BR/&gt;Likening us to
       dances is like dykes to a lance.&lt;BR/&gt;</content>
@@ -2632,7 +2632,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-08-18T09:31:00.001+02:00</published>
     <updated>2009-11-27T18:01:55.890+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Fugue #1</title>
     <content type='html'>&lt;blockquote&gt;
       &lt;p&gt;With no Vaseline: / Just a match and a little bit of gasoline.&lt;/p&gt;
@@ -2677,7 +2677,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-08-16T16:45:00.000+02:00</published>
     <updated>2006-08-16T16:45:22.743+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Gugel mek wify fri en vili</title>
     <content type='html'>&lt;a
       href="http://googleblog.blogspot.com/2006/08/free-citywide-wifi-in-mountain-view.html"&gt;Official
@@ -2712,7 +2712,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-08-14T18:18:00.000+02:00</published>
     <updated>2006-08-16T12:08:01.596+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>"Torpor:" Toronto to Paris 6002006</title>
     <content type='html'>&lt;div class="schema-list"&gt;
       &lt;div class="schema-list-item-transition"&gt;
@@ -2800,7 +2800,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-08-14T17:53:00.000+02:00</published>
     <updated>2006-08-14T17:55:49.146+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Exciting new music</title>
     <content type='html'>&lt;ul&gt;
       &lt;li&gt;
@@ -2838,7 +2838,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-07-26T14:27:00.000+02:00</published>
     <updated>2006-07-26T15:03:04.276+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;Oh, my God! If you read "Lorem Ipsum" backwards, it says you're
       professing allegiance to Satan!&lt;/p&gt;</content>
@@ -2868,7 +2868,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-07-25T16:06:00.000+02:00</published>
     <updated>2006-07-25T17:48:50.613+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;Keep your wallet in your pocket.&lt;/p&gt;</content>
     <link rel='replies' type='application/atom+xml'
@@ -2897,7 +2897,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-07-12T15:12:00.000+02:00</published>
     <updated>2006-07-12T15:13:38.246+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;a post modern&lt;/p&gt;</content>
     <link rel='replies' type='application/atom+xml'
@@ -2926,7 +2926,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-07-12T15:10:00.000+02:00</published>
     <updated>2006-07-12T15:12:32.416+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;electronic text&lt;/p&gt;</content>
     <link rel='replies' type='application/atom+xml'
@@ -2955,7 +2955,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-06-05T14:52:00.000+02:00</published>
     <updated>2006-06-05T14:56:40.646+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>The dimension of Wutang</title>
     <content type='html'>&lt;p&gt;I just found some awesome stuff on the Wikipedia after reading
       about the Wu Tang Clan:&lt;/p&gt;
@@ -3014,7 +3014,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-05-05T10:25:00.000+02:00</published>
     <updated>2006-05-05T10:32:34.320+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>Are there any Christian Satanists?</title>
     <content type='html'>&lt;p&gt;Are there any Christian Satanists? Cause, to worship Satan, you
       have to be Christian, Jewish or Muslim, right?&lt;/p&gt;
@@ -3063,7 +3063,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-04-07T11:01:00.000+02:00</published>
     <updated>2006-04-07T11:01:56.483+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>supertitle is five</title>
     <content type='html'>supertitle is five years old. Happy birthday, supertitle!</content>
     <link rel='replies' type='application/atom+xml'
@@ -3092,7 +3092,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-03-31T15:30:00.000+02:00</published>
     <updated>2006-03-31T15:32:34.926+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'></title>
     <content type='html'>&lt;p&gt;Yes. I managed to add another article.&lt;/p&gt;
       &lt;ul&gt;
@@ -3125,7 +3125,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2006-03-24T10:32:00.000+01:00</published>
     <updated>2006-03-24T10:34:02.803+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#post' />
+      term='post' />
     <title type='text'>This is not a log but a pile; a bpile if you will</title>
     <content type='html'>&lt;p&gt;Martin, you should compile the following.&lt;/p&gt;
       &lt;ul&gt;
@@ -3163,7 +3163,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2011-02-16T20:49:57.181+01:00</published>
     <updated>2011-02-17T17:00:49.157+01:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#comment' />
+      term='comment' />
     <title type='text'>tres interessant, merci</title>
     <content type='html'>tres interessant, merci</content>
     <link rel='edit' type='application/atom+xml'
@@ -3192,7 +3192,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2011-04-29T06:44:41.713+02:00</published>
     <updated>2011-04-29T16:50:40.831+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#comment' />
+      term='comment' />
     <title type='text'>Tell me what you eat, and I will tell you what you...</title>
     <content type='html'>Tell me what you eat, and I will tell you what you are.</content>
     <link rel='edit' type='application/atom+xml'
@@ -3221,7 +3221,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2011-05-17T07:30:58.893+02:00</published>
     <updated>2011-05-18T15:10:57.808+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#comment' />
+      term='comment' />
     <title type='text'>What a great web log. I spend hours on the net rea...</title>
     <content type='html'>What a great web log. I spend hours on the net reading blogs, about tons of
       various subjects. I have to first of all give praise to whoever created your theme and second
@@ -3255,7 +3255,7 @@ xmlns:georss='http://www.georss.org/georss'>
     <published>2011-05-18T15:16:29.101+02:00</published>
     <updated>2011-05-18T15:16:29.101+02:00</updated>
     <category scheme='http://schemas.google.com/g/2005#kind'
-      term='http://schemas.google.com/blogger/2008/kind#comment' />
+      term='comment' />
     <title type='text'>I sincerely thank you for your commendations and e...</title>
     <content type='html'>I sincerely thank you for your commendations and exceptional cheer.</content>
     <link rel='edit' type='application/atom+xml'

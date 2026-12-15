@@ -6,16 +6,16 @@
         <xsl:apply-templates select="/feed/entry" />
     </xsl:template>
 
-    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#template']">
+    <xsl:template match="entry[category/@term='template']">
     </xsl:template>
-    
-    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#settings']">
+
+    <xsl:template match="entry[category/@term='settings']">
     </xsl:template>
-    
-    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#comment']">
+
+    <xsl:template match="entry[category/@term='comment']">
     </xsl:template>
-    
-    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post']">
+
+    <xsl:template match="entry[category/@term='post']">
         <xsl:variable name="postId" select="id"></xsl:variable>
         <xsl:variable name="postYear" select="substring(published, 1, 4)"></xsl:variable>
         <xsl:variable name="postMonth" select="substring(published, 6, 2)"></xsl:variable>
@@ -59,5 +59,5 @@
             </div>
         </exsl:document>
     </xsl:template>
-    
+
   </xsl:stylesheet>

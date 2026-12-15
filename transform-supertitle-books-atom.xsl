@@ -21,7 +21,7 @@
                     <div class="navigation">
                         <a id="navigatehome" href="../../../index.html">Supertitle Home</a>
                     </div>
-                    <xsl:apply-templates select="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid'][generate-id(.)=generate-id(key('postYearKey', substring(published, 1, 4))[1])]" mode="index"></xsl:apply-templates>
+                    <xsl:apply-templates select="entry[category/@term='post'][id!='uuid'][generate-id(.)=generate-id(key('postYearKey', substring(published, 1, 4))[1])]" mode="index"></xsl:apply-templates>
                     <script src="../../../app.js" type="module"></script>
                     <div id="footer">
                         <p>This page uses fonts from <a href="https://github.com/theleagueof/fanwood">The League of Movable Type</a>.</p>
@@ -32,7 +32,7 @@
     </xsl:template>
 
     <!-- in the index, lists the posts for a single year -->
-    <xsl:template match="entry[category/@term='http://schemas.google.com/blogger/2008/kind#post'][id!='uuid']" mode="index">
+    <xsl:template match="entry[category/@term='post'][id!='uuid']" mode="index">
         <h1 class="postYear"><xsl:value-of select="substring(published, 1, 4)"></xsl:value-of></h1>
         <ul>
             <xsl:for-each select="key('postYearKey', substring(published, 1, 4))">
